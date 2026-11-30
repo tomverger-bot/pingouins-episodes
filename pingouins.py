@@ -34,6 +34,15 @@ def resolve(base, p):
     return p if os.path.isabs(p) else os.path.join(base, p)
 
 
+def clip_path(base, p):
+    """Chemin du clip d'un plan, ou None s'il n'existe pas encore (le plan est alors monté avec son image)."""
+    if not p.get('video'): return None
+    v = resolve(base, p['video'])
+    if os.path.exists(v): return v
+    if not p.get('image'): raise SystemExit('clip manquant et pas d\'image de secours : ' + v)
+    print('clip absent, image de secours :', p['video'], '->', p['image']); return None
+
+
 # ------------------------------------------------------------------ texte à l'écran
 def text_center(d, y, text, f, fill, stroke=6):
     tw = d.textlength(text, font=f)
@@ -489,7 +498,7 @@ def cmd_episode(spec_path):
         lead = 0.55 if i == 0 else 0.12; tail = 2.2 if i == len(plans) - 1 else 0.30
         total = round((lead + a['dur'] + tail) * FPS) / FPS
         items = [[k, sp, tx, (lead + s - 0.04) if j else 0] for j, (k, sp, tx, s) in enumerate(a['items'])]
-        jobs.append({'image': resolve(base, p['image']) if p.get('image') else None, 'video': resolve(base, p['video']) if p.get('video') else None, 'items': items, 'total': total, 'opts': p.get('opts', {}),
+        jobs.append({'image': resolve(base, p['image']) if p.get('image') else None, 'video': clip_path(base, p), 'items': items, 'total': total, 'opts': p.get('opts', {}),
                      'out': os.path.join(work, f'plan_{i + 1:02d}.mp4'), 'idx': i, 'first': i == 0, 'last': i == len(plans) - 1})
         timeline.append({'t0': t, 'dur': total, 'items': items, 'opts': p.get('opts', {})})
         vtrack.append((t + lead, a['wav'])); t += total
@@ -514,7 +523,7 @@ def cmd_short(spec_path):
         items = build(p['lines']); s = 0.0
         for it in items: d = it[3]; it[3] = s; s += d
         total = round((s + (1.2 if i == len(plans) - 1 else 0.1)) * FPS) / FPS
-        jobs.append({'image': resolve(base, p['image']) if p.get('image') else None, 'video': resolve(base, p['video']) if p.get('video') else None, 'items': items, 'total': total, 'opts': p.get('opts', {}),
+        jobs.append({'image': resolve(base, p['image']) if p.get('image') else None, 'video': clip_path(base, p), 'items': items, 'total': total, 'opts': p.get('opts', {}),
                      'out': os.path.join(work, f'plan_{i + 1:02d}.mp4'), 'idx': i, 'first': i == 0, 'last': i == len(plans) - 1})
         timeline.append({'t0': t, 'dur': total, 'items': items, 'opts': p.get('opts', {})}); t += total
     render_all(jobs)

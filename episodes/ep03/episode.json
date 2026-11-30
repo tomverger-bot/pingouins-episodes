@@ -1,0 +1,293 @@
+{
+ "episode": 3,
+ "title": "Cosmo Taverny",
+ "match": "J6 29/11/2026 Pierrelaye 2-4 Cosmo Taverny",
+ "voice": "voix.mp3",
+ "output": "Les_Pingouins_E03.mp4",
+ "kicker": "FC Pierrelaye CDM · J6 · dimanche 29 novembre 2026",
+ "motto": "« On perd un ballon ? On s'encourage. On marque ? On s'encourage encore plus fort. »",
+ "next": "Épisode 4 : Saint-Brice · dimanche 6 décembre · 9h30 · à la maison",
+ "music": {
+  "file": "assets/music/run_toward_tomorrow.mp3",
+  "start": 0
+ },
+ "cover": {
+  "image": "N5.jpg",
+  "kicker": "ÉPISODE 3",
+  "title": "Cosmo Taverny",
+  "subtitle": "Onze sous la pluie",
+  "output": "couverture_E03.jpg"
+ },
+ "caption": "Un but encaissé en une seconde, onze Pingouins pendant 70 minutes sous la pluie… et une équipe qui s'encourage jusqu'au bout. 🐧 Épisode 3 : Cosmo Taverny.\n#LesPingouins #FootAmateur #Anime #FootballAnime #CDM",
+ "acts": [
+  {
+   "label": "Acte 1",
+   "title": "Une seconde",
+   "from": 1
+  },
+  {
+   "label": "Acte 2",
+   "title": "Le papier a pris la pluie",
+   "dark": true,
+   "from": 3
+  },
+  {
+   "label": "Acte 3",
+   "title": "Le petit nouveau",
+   "from": 6
+  },
+  {
+   "label": "Acte 4",
+   "title": "À onze",
+   "dark": true,
+   "from": 8
+  },
+  {
+   "label": "Acte 5",
+   "title": "La Machine",
+   "from": 9
+  },
+  {
+   "label": "Acte 6",
+   "title": "On s'encourage",
+   "from": 11
+  }
+ ],
+ "prompts": [
+  {
+   "title": "N1 · plans 01 et 05 · une seconde",
+   "note": "Plan de groupe, aucun visage détaillé · sert aussi au clip1",
+   "text": "Modern Japanese sports anime style, clean cel shading, bold ink outlines, expressive eyes, dramatic lighting, rich saturated colors, subtle film grain, vertical 9:16 format, no text, no logos, no brand marks.\n\nHeavy rain on a grass football pitch on a grey Sunday morning. Kick-off of the second half: the ball is already rippling the back of the net, water spraying off the netting. In the foreground, seen from behind and from the side, several players in plain black football jerseys with white numbers, black shorts and black socks stand frozen in shock, one still with a water bottle in hand near the touchline. In the background, players in plain dark red jerseys raise their arms. Faces small and not detailed. Low camera angle, rain streaks, puddles reflecting grey light, dramatic tension. No sponsor, no crest, no text, no scoreboard."
+  },
+  {
+   "title": "N2 · plan 06 · le coup franc de Nicolas",
+   "note": "Portrait de Nicolas F. · clip2",
+   "text": "Modern Japanese sports anime style, clean cel shading, bold ink outlines, expressive eyes, dramatic lighting, rich saturated colors, subtle film grain, vertical 9:16 format, no text, no logos, no brand marks.\n\nUse exactly the face of NICOLAS (number 19) from the portrait I gave you earlier. Nicolas, in a plain black football jersey with a white number 19 on the chest, black shorts and black socks, takes a free kick in heavy rain: his striking foot hits the ball, a burst of water explodes from the wet grass, his eyes focused and determined. Behind the ball, a wall of four players in plain dark red jerseys, and further away a goalkeeper in a yellow jersey. Low dramatic camera angle from beside the ball, rain streaks, wind lines, epic shonen energy. Only Nicolas's face is detailed. No sponsor, no crest, no text."
+  },
+  {
+   "title": "N3 · plan 07 · Vincent a tout suivi",
+   "note": "Portrait de Vincent",
+   "text": "Modern Japanese sports anime style, clean cel shading, bold ink outlines, expressive eyes, dramatic lighting, rich saturated colors, subtle film grain, vertical 9:16 format, no text, no logos, no brand marks.\n\nUse exactly the face of VINCENT (number 6) from the portrait I gave you earlier. In heavy rain, a goalkeeper in a yellow jersey dives and punches the ball away, and Vincent, in a plain black football jersey with a white number 6 on the chest, black shorts and black socks, arrives at full speed and slides on the wet grass to push the rebound into the net, a long trail of water behind him. The goalkeeper's face is small and not detailed. Close-up action, low angle near the goal line, the net bulging, rain drops frozen in the air, explosive impact. No sponsor, no crest, no text."
+  },
+  {
+   "title": "N4 · plan 09 · Kevin casse une ligne",
+   "note": "Portrait de Kevin (kevin.jpg ou kevin_2.jpg) · son numéro est maintenant le 5",
+   "text": "Modern Japanese sports anime style, clean cel shading, bold ink outlines, expressive eyes, dramatic lighting, rich saturated colors, subtle film grain, vertical 9:16 format, no text, no logos, no brand marks.\n\nUse exactly the face of KEVIN (number 5) from the portrait I gave you earlier. Kevin, in a plain black football jersey with a white number 5 on the chest, black shorts and black socks, drives forward with the ball at his feet through the rain and bursts between three players in plain dark red jerseys who are left behind him, splitting their line. Powerful running pose, head up, mud and water splashing, motion blur on the defenders, a glowing aura of determination around him. Front three-quarter view, slightly low angle. Only Kevin's face is detailed. No sponsor, no crest, no text."
+  },
+  {
+   "title": "N5 · plan 10 et couverture · le but de Keanu",
+   "note": "Portraits de Keanu (keanu_joachim.jpg, celui de gauche ou de droite selon le portrait) et de Johnny · clip3",
+   "text": "Modern Japanese sports anime style, clean cel shading, bold ink outlines, expressive eyes, dramatic lighting, rich saturated colors, subtle film grain, vertical 9:16 format, no text, no logos, no brand marks.\n\nUse exactly the face of KEANU (number 8) and the face of JOHNNY (number 3) from the portraits I gave you earlier. At the edge of the penalty area, in the rain, Keanu, in a plain black football jersey with a white number 8 on the chest, black shorts and black socks, strikes the ball calmly with the inside of his foot, perfectly balanced, eyes locked on the bottom corner. Behind him, Johnny, in a plain black jersey with a white number 3, has just played the cut-back pass and watches, fist starting to rise. In the far background, a goalkeeper in a yellow jersey stretches too late. Dynamic diagonal composition, rain streaks, puddle reflections, epic moment. Two detailed faces only. No sponsor, no crest, no text."
+  }
+ ],
+ "clips": [
+  {
+   "title": "clip1 · plans 01 et 05 · une seconde",
+   "note": "À partir de l'image N1",
+   "text": "Keep the exact anime style and faces. The ball slams into the back of the net and the soaked netting ripples violently, spraying water, while the players in black jerseys in the foreground freeze, then slowly lower their heads in disbelief as the rain pours down. Slow camera push-in from behind the players toward the goal. No text, no speech, no music."
+  },
+  {
+   "title": "clip2 · plan 06 · le coup franc de Nicolas",
+   "note": "À partir de l'image N2",
+   "text": "Keep the exact anime style and faces. The player strikes the free kick with full power: water explodes from the grass, the ball curls over the wall of red players and flies toward the goal through the rain. Low camera that starts on the boot, then whips up and follows the ball in slow motion. No text, no speech, no music."
+  },
+  {
+   "title": "clip3 · plan 10 · le but de Keanu",
+   "note": "À partir de l'image N5",
+   "text": "Keep the exact anime style and faces. The player in number 8 side-foots the ball, it rolls fast across the wet grass into the bottom corner, then he turns and raises both arms while his teammate in number 3 runs toward him to celebrate. Slow-motion camera orbit around the scorer, rain drops sparkling. No text, no speech, no music."
+  }
+ ],
+ "plans": [
+  {
+   "image": "N1.jpg",
+   "video": "clip1.mp4",
+   "kind": "veo",
+   "screen": "Clip animé (clip1, début) · Sous la pluie, le ballon fait trembler le filet, les Pingouins figés de dos.",
+   "lines": [
+    "Une seconde.",
+    "C'est le temps qu'il faut pour cligner des yeux…",
+    "ou pour encaisser un but."
+   ],
+   "voice": "[whispers] Une seconde. [dramatic] C'est le temps qu'il faut pour cligner des yeux… [short pause] [serious] ou pour encaisser un but.",
+   "opts": {
+    "clip": [
+     0,
+     4
+    ]
+   }
+  },
+  {
+   "image": "../ep02/N4.jpg",
+   "kind": "reuse",
+   "screen": "Précédemment : le lob d'Ayrton contre Eaubonne (image N4 de l'épisode 2).",
+   "lines": [
+    "Précédemment… un lob magique,",
+    "puis deux buts encaissés en six minutes."
+   ],
+   "voice": "[mysterious] Précédemment… un lob magique, puis deux buts encaissés en six minutes.",
+   "opts": {}
+  },
+  {
+   "image": "assets/pilot/01.jpg",
+   "kind": "reuse",
+   "screen": "Le terrain du Haut, sous une pluie battante (pilote 01 + pluie).",
+   "lines": [
+    "29 novembre. Pierrelaye. Il pleut.",
+    "On reçoit les derniers.",
+    "Sur le papier, c'est facile.",
+    "Mais le papier a pris la pluie."
+   ],
+   "voice": "[dramatic] Vingt-neuf novembre. Pierrelaye. Il pleut. [serious] On reçoit les derniers. Sur le papier, c'est facile. [short pause] [amused] Mais le papier a pris la pluie.",
+   "opts": {
+    "n": 1,
+    "rain": 1
+   }
+  },
+  {
+   "image": "../ep02/N5.jpg",
+   "kind": "reuse",
+   "screen": "Tom à genoux, la main sur la cuisse (image N5 de l'épisode 2), sous la pluie. 0-1 à l'écran.",
+   "lines": [
+    "Douze Pingouins au départ.",
+    "Vingtième minute… Tom sort, blessé.",
+    "Le joueur-entraîneur devient entraîneur tout court.",
+    "Mi-temps :",
+    "!! 0-1"
+   ],
+   "voice": "[serious] Douze Pingouins au départ. [dramatic] Vingtième minute… Tom sort, blessé. [amused] Le joueur-entraîneur devient entraîneur tout court. [tense] Mi-temps : zéro à un.",
+   "opts": {
+    "rain": 1
+   }
+  },
+  {
+   "image": "N1.jpg",
+   "video": "clip1.mp4",
+   "kind": "veo",
+   "screen": "Clip animé (clip1, suite) · Le filet tremble encore, les têtes se baissent. 0-2 à l'écran.",
+   "lines": [
+    "Retour des vestiaires…",
+    "une seconde plus tard :",
+    "!! 0-2",
+    "Le chrono n'avait même pas démarré."
+   ],
+   "voice": "[tense] Retour des vestiaires… [short pause] [dramatic] une seconde plus tard : zéro à deux. [amused] Le chrono n'avait même pas démarré.",
+   "opts": {
+    "clip": [
+     3,
+     10
+    ]
+   }
+  },
+  {
+   "image": "N2.jpg",
+   "video": "clip2.mp4",
+   "kind": "veo",
+   "screen": "Clip animé (clip2) · Nicolas F. (19) frappe le coup franc sous la pluie, le ballon passe le mur.",
+   "lines": [
+    "Alors le petit nouveau s'avance. Nicolas.",
+    "Objectif de la saison :",
+    "tenir dix minutes sans chercher son souffle.",
+    "Objectif du jour : faire trembler un gardien.",
+    "!! COUP FRANC"
+   ],
+   "voice": "[mysterious] Alors le petit nouveau s'avance. Nicolas. [serious] Objectif de la saison : tenir dix minutes sans chercher son souffle. [intense] Objectif du jour : faire trembler un gardien.",
+   "opts": {
+    "lines": true
+   }
+  },
+  {
+   "image": "N3.jpg",
+   "kind": "new",
+   "screen": "N3 · Le gardien repousse, Vincent (6) glisse et pousse le ballon au fond. 1-2 à l'écran.",
+   "lines": [
+    "Le gardien repousse…",
+    "mais l'homme du dimanche avait tout suivi. Vincent !",
+    "!! 1-2"
+   ],
+   "voice": "[excited] Le gardien repousse… [short pause] mais l'homme du dimanche avait tout suivi. Vincent ! [shouting] Un à deux !",
+   "opts": {
+    "shake": 1,
+    "lines": true
+   }
+  },
+  {
+   "image": "assets/pilot/11.jpg",
+   "kind": "reuse",
+   "screen": "Les géants (pilote 11), sous la pluie. 1-3 puis 1-4 à l'écran.",
+   "lines": [
+    "Mais à onze, sous la pluie,",
+    "chaque mètre pèse une tonne.",
+    "!! 1-3",
+    "!! 1-4"
+   ],
+   "voice": "[tense] Mais à onze, sous la pluie, chaque mètre pèse une tonne. [sad] Un à trois. Un à quatre.",
+   "opts": {
+    "rain": 1,
+    "heart": 1
+   }
+  },
+  {
+   "image": "N4.jpg",
+   "kind": "new",
+   "screen": "N4 · Kevin (5) traverse balle au pied la ligne des rouges, traits de vitesse.",
+   "lines": [
+    "Et pourtant… Kevin.",
+    "Le Soldat absolu casse une ligne entière.",
+    "Huit poumons. Zéro frein.",
+    "Profondeur pour Johnny…"
+   ],
+   "voice": "[dramatic] Et pourtant… Kevin. [intense] Le Soldat absolu casse une ligne entière. [excited] Huit poumons. Zéro frein. Profondeur pour Johnny…",
+   "opts": {
+    "lines": true,
+    "zoom": 0.06
+   }
+  },
+  {
+   "image": "N5.jpg",
+   "video": "clip3.mp4",
+   "kind": "veo",
+   "screen": "Clip animé (clip3) · Keanu (8) plat du pied au bord de la surface, Johnny (3) derrière lui. 2-4 à l'écran.",
+   "lines": [
+    "Flash… ou presque : remise en retrait.",
+    "Keanu. La Machine.",
+    "Plat du pied, sécurité.",
+    "!! 2-4",
+    "Il ne plaque plus…",
+    "il accompagne fermement."
+   ],
+   "voice": "[intense] Flash… ou presque : remise en retrait. [dramatic] Keanu. Plat du pied, sécurité. [shouting] Deux à quatre ! [amused] Il ne plaque plus… il accompagne fermement.",
+   "opts": {}
+  },
+  {
+   "image": "../ep02/N8.jpg",
+   "kind": "reuse",
+   "screen": "Les Pingouins bras dessus bras dessous sous la pluie (image N8 de l'épisode 2).",
+   "lines": [
+    "Défaite. Soixante-dix minutes à onze.",
+    "Mais ici, on perd un ballon ? On s'encourage.",
+    "On marque ?",
+    "On s'encourage… encore plus fort."
+   ],
+   "voice": "[proud] Défaite. Soixante-dix minutes à onze. [serious] Mais ici, on perd un ballon ? On s'encourage. [excited] On marque ? [short pause] On s'encourage… encore plus fort.",
+   "opts": {
+    "n": 1,
+    "rain": 1
+   }
+  },
+  {
+   "image": "assets/pilot/18.jpg",
+   "kind": "reuse",
+   "screen": "Le stade de Pierrelaye au soleil (pilote 18). PROCHAIN CHAPITRE : SAINT-BRICE · 06/12 · 9H30 · @lespingouinscdm.",
+   "lines": [
+    "Prochain chapitre : Saint-Brice.",
+    "Dimanche 6 décembre, 9h30, à la maison.",
+    "Abonne-toi… on se retrouve au prochain épisode.",
+    "@lespingouinscdm"
+   ],
+   "voice": "[dramatic] Prochain chapitre : Saint-Brice. Dimanche six décembre, neuf heures trente, à la maison. [whispers] Abonne-toi… on se retrouve au prochain épisode.",
+   "opts": {
+    "n": 1
+   }
+  }
+ ]
+}

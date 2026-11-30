@@ -8,6 +8,7 @@ Champs utilisés en plus de ceux du montage :
   plans[].kind   : "new" (nouvelle image), "reuse" (image réutilisée) ou "veo"
   acts           : [{"label": "Acte 1", "title": "…", "from": 1, "dark": false}, …]  (numéro du premier plan de l'acte)
   prompts        : [{"title": "N1 · plan 04 · …", "note": "…", "text": "…"}]
+  clips          : [{"title": "clip1 · plans 01 et 05 · …", "note": "à partir de N1", "text": "prompt anglais"}]  (clips animés Gemini)
   caption        : légende TikTok / Instagram
   kicker, motto, next : textes d'en-tête et de fin
 """
@@ -15,7 +16,7 @@ import html, json, os, re, sys
 
 KIT = os.path.dirname(os.path.abspath(__file__))
 e = html.escape
-TAG = {'new': ('fixe', 'Nouvelle image'), 'reuse': ('reuse', 'Image réutilisée'), 'veo': ('veo', 'Animé · Veo')}
+TAG = {'new': ('fixe', 'Nouvelle image'), 'reuse': ('reuse', 'Image réutilisée'), 'veo': ('veo', 'Clip animé')}
 EXTRA = """
 .bloc{margin-top:40px}
 .bloc h2{font-family:var(--titre);font-weight:400;font-size:clamp(30px,7vw,42px);letter-spacing:.03em;border-bottom:2px solid var(--or);padding-bottom:8px;margin-bottom:16px}
@@ -66,6 +67,12 @@ def main(path):
                  f'<h2>{e(a["title"])}</h2></div><div class="scenes">{cards}</div></section>')
     k = 0; prompts = ''
     for pr in s.get('prompts', []): prompts += block(pr['title'], pr.get('note'), pr['text'], k); k += 1
+    clips = ''
+    for c in s.get('clips', []): clips += block(c['title'], c.get('note'), c['text'], k); k += 1
+    clips_sec = ('' if not clips else f'<section class="bloc"><h2>Les {len(s["clips"])} clips animés · Gemini Vidéos</h2>'
+                 '<p class="intro">Une fois les images faites : ouvre Gemini, outil Vidéos, <b>une nouvelle conversation par clip</b>. Ajoute l\'image indiquée, '
+                 'colle le prompt, lance, puis télécharge la vidéo. Nomme-les clip1, clip2, clip3 et envoie-les-moi avec les images et la voix. '
+                 'Si un clip ne sort pas, pas grave : le plan sera monté avec son image et les effets.</p>' + clips + '</section>')
     vo = '\n\n'.join(p['voice'] for p in plans)
     vo_b = block('Voix off complète · ElevenLabs', 'Fred - Radio Host · Eleven v4 · stabilité 30 · similarité 75 · Français · en une seule génération', vo, k); k += 1
     cap_b = block('Légende TikTok et Instagram', None, s.get('caption', ''), k)
@@ -90,6 +97,7 @@ def main(path):
 <main>{body}</main>
 <section class="bloc"><h2>Les {nnew} nouvelles images · Gemini</h2>
 <p class="intro">À coller une par une dans ta conversation Gemini qui a les portraits. Nomme-les N1, N2… et envoie-les-moi. Les autres plans reprennent des images existantes.</p>{prompts}</section>
+{clips_sec}
 <section class="bloc"><h2>La voix off</h2><p class="intro">À coller en une seule génération. Garde les lignes vides entre les paragraphes : elles servent au découpage par plan.</p>{vo_b}</section>
 <section class="bloc"><h2>Publication</h2>{cap_b}<div class="rappel">Programme à 18h sur TikTok et Instagram, avec l'étiquette « Contenu généré par IA ».</div></section>
 <div class="fin"><strong>À suivre…</strong>{e(s.get('next', ''))}<br>@lespingouinscdm</div>
