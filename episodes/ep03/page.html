@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Les Pingouins — Épisode 3 : Cosmo Taverny</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow:wght@400;500;600&family=Barlow+Condensed:wght@600;700;800&display=swap" rel="stylesheet">
+<style>
+/* Univers unique sombre : nuit d'anime, or du club, sous-titres jaunes comme sur TikTok.
+   Mise en page : en-tête, sélecteur de lecture, 4 actes en colonne, scènes en cartes. */
+:root{
+  color-scheme:dark;
+  --nuit:#0a0f1a;
+  --encre:#121a2b;
+  --bord:#26324a;
+  --or:#e8b84b;
+  --sous-titre:#ffe14d;
+  --craie:#eef1f6;
+  --doux:#9aa6bd;
+  --rouge:#e0483a;
+  --vert:#2d9b56;
+  --titre:"Bebas Neue","Arial Narrow",Impact,sans-serif;
+  --cond:"Barlow Condensed","Arial Narrow",sans-serif;
+  --corps:"Barlow",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{background:var(--nuit);color:var(--craie);font-family:var(--corps);font-size:16px;line-height:1.55}
+.page{max-width:980px;margin:0 auto;padding:0 16px 64px}
+
+header{position:relative;overflow:hidden;padding:44px 0 28px;text-align:center}
+header::before{content:"";position:absolute;inset:-40%;background:repeating-conic-gradient(from 0deg at 50% 60%,rgba(232,184,75,.07) 0deg 2deg,transparent 2deg 9deg);pointer-events:none}
+.kicker{position:relative;font-family:var(--cond);font-weight:700;letter-spacing:.22em;text-transform:uppercase;color:var(--or);font-size:13px}
+h1{position:relative;font-family:var(--titre);font-weight:400;font-size:clamp(52px,13vw,104px);line-height:.92;letter-spacing:.02em;margin:8px 0 10px;text-wrap:balance}
+h1 span{color:var(--or)}
+.devise{position:relative;font-family:var(--cond);font-weight:700;font-size:clamp(18px,4.4vw,24px);color:var(--sous-titre);text-shadow:0 0 1px #000,0 2px 0 #000,2px 0 0 #000,-2px 0 0 #000,0 -2px 0 #000}
+.stats{position:relative;display:flex;justify-content:center;flex-wrap:wrap;gap:8px;margin-top:20px}
+.stat{border:1px solid var(--bord);background:rgba(18,26,43,.8);border-radius:999px;padding:6px 14px;font-family:var(--cond);font-weight:600;font-size:14px;color:var(--doux);font-variant-numeric:tabular-nums}
+.stat b{color:var(--craie);font-weight:700}
+
+.mode{position:sticky;top:0;z-index:5;background:linear-gradient(var(--nuit) 75%,rgba(10,15,26,0));padding:12px 0 16px;display:flex;justify-content:center}
+.seg{display:inline-flex;border:1px solid var(--bord);border-radius:999px;background:var(--encre);padding:4px;gap:4px}
+.seg button{font-family:var(--cond);font-weight:700;font-size:15px;letter-spacing:.04em;color:var(--doux);background:transparent;border:0;border-radius:999px;min-height:40px;padding:0 16px;cursor:pointer}
+.seg button[aria-pressed="true"]{background:var(--or);color:#1b1405}
+.seg button:focus-visible{outline:2px solid var(--sous-titre);outline-offset:2px}
+
+.acte{margin-top:36px}
+.acte-tete{display:flex;align-items:baseline;gap:12px;border-bottom:2px solid var(--or);padding-bottom:8px;margin-bottom:16px}
+.acte-num{font-family:var(--titre);font-size:20px;color:var(--or);letter-spacing:.08em;white-space:nowrap}
+.acte h2{font-family:var(--titre);font-weight:400;font-size:clamp(30px,7vw,42px);letter-spacing:.03em;line-height:1}
+.acte.sombre .acte-tete{border-color:var(--rouge)}
+.acte.sombre .acte-num{color:var(--rouge)}
+
+.scenes{display:flex;flex-direction:column;gap:12px}
+.scene{display:grid;grid-template-columns:72px minmax(0,1fr) minmax(0,1fr);border:1px solid var(--bord);border-radius:14px;background:var(--encre);overflow:hidden}
+.num{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;background:#0d1422;border-right:1px solid var(--bord);padding:12px 6px}
+.num strong{font-family:var(--titre);font-weight:400;font-size:30px;line-height:1;color:var(--craie);font-variant-numeric:tabular-nums}
+.tag{font-family:var(--cond);font-weight:700;font-size:11px;letter-spacing:.06em;text-transform:uppercase;border-radius:999px;padding:2px 8px;white-space:nowrap}
+.tag.fixe{background:#1d2a42;color:var(--doux)}
+.tag.veo{background:var(--or);color:#1b1405}
+.tag.carte{background:#2a1f3d;color:#cdb8ff}
+.vu,.vo{padding:14px 16px}
+.lab{font-family:var(--cond);font-weight:700;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--doux);margin-bottom:6px}
+.vu p{color:#cfd6e4;font-size:15px}
+.vo{background:#05070d;border-left:1px solid var(--bord)}
+.vo p{font-family:var(--cond);font-weight:700;font-size:19px;line-height:1.35;color:var(--sous-titre);text-shadow:0 0 1px #000,0 2px 0 #000,2px 0 0 #000,-2px 0 0 #000,0 -2px 0 #000}
+.cri{display:inline-block;margin-top:10px;background:var(--craie);color:#0a0f1a;font-family:var(--titre);font-size:22px;letter-spacing:.04em;padding:2px 12px;border-radius:12px 12px 12px 2px;transform:rotate(-2deg)}
+.nom{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 10px;margin-bottom:6px}
+.nom b{font-family:var(--titre);font-weight:400;font-size:34px;line-height:1;letter-spacing:.03em;color:var(--craie)}
+.nom i{font-style:normal;font-family:var(--cond);font-weight:700;font-size:15px;color:var(--or);text-transform:uppercase;letter-spacing:.06em}
+.scene.carte{border-color:#3a2d55}
+
+body[data-mode="vo"] .vu,body[data-mode="vo"] .num .tag{display:none}
+body[data-mode="vo"] .scene{grid-template-columns:72px minmax(0,1fr)}
+body[data-mode="vo"] .vo{border-left:0}
+body[data-mode="vu"] .vo{display:none}
+body[data-mode="vu"] .scene{grid-template-columns:72px minmax(0,1fr)}
+
+.fin{margin-top:40px;text-align:center;border:1px dashed var(--bord);border-radius:14px;padding:22px 16px;color:var(--doux);font-size:15px}
+.fin strong{display:block;font-family:var(--titre);font-weight:400;font-size:30px;color:var(--or);letter-spacing:.04em;margin-bottom:4px}
+
+@media (max-width:640px){
+  .scene,body[data-mode] .scene{grid-template-columns:56px minmax(0,1fr)}
+  .num{grid-row:span 2}
+  .num strong{font-size:24px}
+  .vo{border-left:0;border-top:1px solid var(--bord)}
+  body[data-mode="vo"] .vo,body[data-mode="vu"] .vu{border-top:0}
+  body[data-mode] .num{grid-row:auto}
+  body[data-mode="tout"] .num{grid-row:span 2}
+  .vo p{font-size:18px}
+}
+@media (prefers-reduced-motion:reduce){*{scroll-behavior:auto}}
+
+.bloc{margin-top:40px}
+.bloc h2{font-family:var(--titre);font-weight:400;font-size:clamp(30px,7vw,42px);letter-spacing:.03em;border-bottom:2px solid var(--or);padding-bottom:8px;margin-bottom:16px}
+.bloc p.intro{color:var(--doux);font-size:15px;margin-bottom:14px}
+.prompt{border:1px solid var(--bord);border-radius:14px;background:var(--encre);margin-bottom:12px;overflow:hidden}
+.ptete{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 14px;border-bottom:1px solid var(--bord)}
+.ptete b{display:block;font-family:var(--cond);font-weight:700;font-size:17px}
+.ptete span{display:block;color:var(--or);font-size:13px;font-family:var(--cond);font-weight:600}
+.copy{flex:none;font-family:var(--cond);font-weight:700;font-size:14px;background:var(--or);color:#1b1405;border:0;border-radius:999px;min-height:40px;padding:0 16px;cursor:pointer}
+.copy:focus-visible{outline:2px solid var(--sous-titre);outline-offset:2px}
+.prompt pre{white-space:pre-wrap;word-break:break-word;font:14px/1.5 ui-monospace,SFMono-Regular,Menlo,monospace;color:#cfd6e4;padding:14px;margin:0;background:#05070d}
+.tag.reuse{background:#173527;color:#8fe0ae}
+.rappel{margin-top:12px;border:1px dashed var(--or);border-radius:12px;padding:12px 14px;color:var(--craie);font-size:15px}
+</style></head>
+<body data-mode="tout"><div class="page">
+<header><div class="kicker">FC Pierrelaye CDM · J6 · dimanche 29 novembre 2026</div>
+<h1>Épisode 3<br><span>Cosmo Taverny</span></h1>
+<p class="devise">« On perd un ballon ? On s&#x27;encourage. On marque ? On s&#x27;encourage encore plus fort. »</p>
+<div class="stats"><span class="stat"><b>12</b> plans</span><span class="stat"><b>5</b> nouvelles images</span>
+<span class="stat">≈ <b>1 min 30</b></span></div></header>
+<nav class="mode" aria-label="Mode de lecture"><div class="seg" role="group">
+<button type="button" data-m="tout" aria-pressed="true">Tout</button><button type="button" data-m="vo" aria-pressed="false">Voix off</button>
+<button type="button" data-m="vu" aria-pressed="false">À l'écran</button></div></nav>
+<main><section class="acte"><div class="acte-tete"><span class="acte-num">Acte 1</span><h2>Une seconde</h2></div><div class="scenes"><article class="scene"><div class="num"><strong>01</strong><span class="tag veo">Clip animé</span></div><div class="vu"><div class="lab">À l'écran</div><p>Clip animé (clip1, début) · Sous la pluie, le ballon fait trembler le filet, les Pingouins figés de dos.</p></div><div class="vo"><div class="lab">Voix off</div><p>Une seconde. C&#x27;est le temps qu&#x27;il faut pour cligner des yeux…  ou pour encaisser un but.</p></div></article><article class="scene"><div class="num"><strong>02</strong><span class="tag reuse">Image réutilisée</span></div><div class="vu"><div class="lab">À l'écran</div><p>Précédemment : le lob d&#x27;Ayrton contre Eaubonne (image N4 de l&#x27;épisode 2).</p></div><div class="vo"><div class="lab">Voix off</div><p>Précédemment… un lob magique, puis deux buts encaissés en six minutes.</p></div></article></div></section><section class="acte sombre"><div class="acte-tete"><span class="acte-num">Acte 2</span><h2>Le papier a pris la pluie</h2></div><div class="scenes"><article class="scene"><div class="num"><strong>03</strong><span class="tag reuse">Image réutilisée</span></div><div class="vu"><div class="lab">À l'écran</div><p>Le terrain du Haut, sous une pluie battante (pilote 01 + pluie).</p></div><div class="vo"><div class="lab">Voix off</div><p>Vingt-neuf novembre. Pierrelaye. Il pleut. On reçoit les derniers. Sur le papier, c&#x27;est facile.  Mais le papier a pris la pluie.</p></div></article><article class="scene"><div class="num"><strong>04</strong><span class="tag reuse">Image réutilisée</span></div><div class="vu"><div class="lab">À l'écran</div><p>Tom à genoux, la main sur la cuisse (image N5 de l&#x27;épisode 2), sous la pluie. 0-1 à l&#x27;écran.</p></div><div class="vo"><div class="lab">Voix off</div><p>Douze Pingouins au départ. Vingtième minute… Tom sort, blessé. Le joueur-entraîneur devient entraîneur tout court. Mi-temps : zéro à un.</p></div></article><article class="scene"><div class="num"><strong>05</strong><span class="tag veo">Clip animé</span></div><div class="vu"><div class="lab">À l'écran</div><p>Clip animé (clip1, suite) · Le filet tremble encore, les têtes se baissent. 0-2 à l&#x27;écran.</p></div><div class="vo"><div class="lab">Voix off</div><p>Retour des vestiaires…  une seconde plus tard : zéro à deux. Le chrono n&#x27;avait même pas démarré.</p></div></article></div></section><section class="acte"><div class="acte-tete"><span class="acte-num">Acte 3</span><h2>Le petit nouveau</h2></div><div class="scenes"><article class="scene"><div class="num"><strong>06</strong><span class="tag veo">Clip animé</span></div><div class="vu"><div class="lab">À l'écran</div><p>Clip animé (clip2) · Nicolas F. (19) frappe le coup franc sous la pluie, le ballon passe le mur.</p></div><div class="vo"><div class="lab">Voix off</div><p>Alors le petit nouveau s&#x27;avance. Nicolas. Objectif de la saison : tenir dix minutes sans chercher son souffle. Objectif du jour : faire trembler un gardien.</p></div></article><article class="scene"><div class="num"><strong>07</strong><span class="tag fixe">Nouvelle image</span></div><div class="vu"><div class="lab">À l'écran</div><p>N3 · Le gardien repousse, Vincent (6) glisse et pousse le ballon au fond. 1-2 à l&#x27;écran.</p></div><div class="vo"><div class="lab">Voix off</div><p>Le gardien repousse… mais l&#x27;homme du dimanche avait tout suivi. Vincent ! Un à deux !</p></div></article></div></section><section class="acte sombre"><div class="acte-tete"><span class="acte-num">Acte 4</span><h2>À onze</h2></div><div class="scenes"><article class="scene"><div class="num"><strong>08</strong><span class="tag reuse">Image réutilisée</span></div><div class="vu"><div class="lab">À l'écran</div><p>Les géants (pilote 11), sous la pluie. 1-3 puis 1-4 à l&#x27;écran.</p></div><div class="vo"><div class="lab">Voix off</div><p>Mais à onze, sous la pluie, chaque mètre pèse une tonne. Un à trois. Un à quatre.</p></div></article></div></section><section class="acte"><div class="acte-tete"><span class="acte-num">Acte 5</span><h2>La Machine</h2></div><div class="scenes"><article class="scene"><div class="num"><strong>09</strong><span class="tag fixe">Nouvelle image</span></div><div class="vu"><div class="lab">À l'écran</div><p>N4 · Kevin (5) traverse balle au pied la ligne des rouges, traits de vitesse.</p></div><div class="vo"><div class="lab">Voix off</div><p>Et pourtant… Kevin. Le Soldat absolu casse une ligne entière. Huit poumons. Zéro frein. Profondeur pour Johnny…</p></div></article><article class="scene"><div class="num"><strong>10</strong><span class="tag veo">Clip animé</span></div><div class="vu"><div class="lab">À l'écran</div><p>Clip animé (clip3) · Keanu (8) plat du pied au bord de la surface, Johnny (3) derrière lui. 2-4 à l&#x27;écran.</p></div><div class="vo"><div class="lab">Voix off</div><p>Flash… ou presque : remise en retrait. Keanu. Plat du pied, sécurité. Deux à quatre ! Il ne plaque plus… il accompagne fermement.</p></div></article></div></section><section class="acte"><div class="acte-tete"><span class="acte-num">Acte 6</span><h2>On s&#x27;encourage</h2></div><div class="scenes"><article class="scene"><div class="num"><strong>11</strong><span class="tag reuse">Image réutilisée</span></div><div class="vu"><div class="lab">À l'écran</div><p>Les Pingouins bras dessus bras dessous sous la pluie (image N8 de l&#x27;épisode 2).</p></div><div class="vo"><div class="lab">Voix off</div><p>Défaite. Soixante-dix minutes à onze. Mais ici, on perd un ballon ? On s&#x27;encourage. On marque ? On s&#x27;encourage… encore plus fort.</p></div></article><article class="scene"><div class="num"><strong>12</strong><span class="tag reuse">Image réutilisée</span></div><div class="vu"><div class="lab">À l'écran</div><p>Le stade de Pierrelaye au soleil (pilote 18). PROCHAIN CHAPITRE : SAINT-BRICE · 06/12 · 9H30 · @lespingouinscdm.</p></div><div class="vo"><div class="lab">Voix off</div><p>Prochain chapitre : Saint-Brice. Dimanche six décembre, neuf heures trente, à la maison. Abonne-toi… on se retrouve au prochain épisode.</p></div></article></div></section></main>
+<section class="bloc"><h2>Les 5 nouvelles images · Gemini</h2>
+<p class="intro">À coller une par une dans ta conversation Gemini qui a les portraits. Nomme-les N1, N2… et envoie-les-moi. Les autres plans reprennent des images existantes.</p><div class="prompt"><div class="ptete"><div><b>N1 · plans 01 et 05 · une seconde</b><span>Plan de groupe, aucun visage détaillé · sert aussi au clip1</span></div><button type="button" class="copy" data-t="p0">Copier</button></div><pre id="p0">Modern Japanese sports anime style, clean cel shading, bold ink outlines, expressive eyes, dramatic lighting, rich saturated colors, subtle film grain, vertical 9:16 format, no text, no logos, no brand marks.
+
+Heavy rain on a grass football pitch on a grey Sunday morning. Kick-off of the second half: the ball is already rippling the back of the net, water spraying off the netting. In the foreground, seen from behind and from the side, several players in plain black football jerseys with white numbers, black shorts and black socks stand frozen in shock, one still with a water bottle in hand near the touchline. In the background, players in plain dark red jerseys raise their arms. Faces small and not detailed. Low camera angle, rain streaks, puddles reflecting grey light, dramatic tension. No sponsor, no crest, no text, no scoreboard.</pre></div><div class="prompt"><div class="ptete"><div><b>N2 · plan 06 · le coup franc de Nicolas</b><span>Portrait de Nicolas F. · clip2</span></div><button type="button" class="copy" data-t="p1">Copier</button></div><pre id="p1">Modern Japanese sports anime style, clean cel shading, bold ink outlines, expressive eyes, dramatic lighting, rich saturated colors, subtle film grain, vertical 9:16 format, no text, no logos, no brand marks.
+
+Use exactly the face of NICOLAS (number 19) from the portrait I gave you earlier. Nicolas, in a plain black football jersey with a white number 19 on the chest, black shorts and black socks, takes a free kick in heavy rain: his striking foot hits the ball, a burst of water explodes from the wet grass, his eyes focused and determined. Behind the ball, a wall of four players in plain dark red jerseys, and further away a goalkeeper in a yellow jersey. Low dramatic camera angle from beside the ball, rain streaks, wind lines, epic shonen energy. Only Nicolas&#x27;s face is detailed. No sponsor, no crest, no text.</pre></div><div class="prompt"><div class="ptete"><div><b>N3 · plan 07 · Vincent a tout suivi</b><span>Portrait de Vincent</span></div><button type="button" class="copy" data-t="p2">Copier</button></div><pre id="p2">Modern Japanese sports anime style, clean cel shading, bold ink outlines, expressive eyes, dramatic lighting, rich saturated colors, subtle film grain, vertical 9:16 format, no text, no logos, no brand marks.
+
+Use exactly the face of VINCENT (number 6) from the portrait I gave you earlier. In heavy rain, a goalkeeper in a yellow jersey dives and punches the ball away, and Vincent, in a plain black football jersey with a white number 6 on the chest, black shorts and black socks, arrives at full speed and slides on the wet grass to push the rebound into the net, a long trail of water behind him. The goalkeeper&#x27;s face is small and not detailed. Close-up action, low angle near the goal line, the net bulging, rain drops frozen in the air, explosive impact. No sponsor, no crest, no text.</pre></div><div class="prompt"><div class="ptete"><div><b>N4 · plan 09 · Kevin casse une ligne</b><span>Portrait de Kevin (kevin.jpg ou kevin_2.jpg) · son numéro est maintenant le 5</span></div><button type="button" class="copy" data-t="p3">Copier</button></div><pre id="p3">Modern Japanese sports anime style, clean cel shading, bold ink outlines, expressive eyes, dramatic lighting, rich saturated colors, subtle film grain, vertical 9:16 format, no text, no logos, no brand marks.
+
+Use exactly the face of KEVIN (number 5) from the portrait I gave you earlier. Kevin, in a plain black football jersey with a white number 5 on the chest, black shorts and black socks, drives forward with the ball at his feet through the rain and bursts between three players in plain dark red jerseys who are left behind him, splitting their line. Powerful running pose, head up, mud and water splashing, motion blur on the defenders, a glowing aura of determination around him. Front three-quarter view, slightly low angle. Only Kevin&#x27;s face is detailed. No sponsor, no crest, no text.</pre></div><div class="prompt"><div class="ptete"><div><b>N5 · plan 10 et couverture · le but de Keanu</b><span>Portraits de Keanu (keanu_joachim.jpg, celui de gauche ou de droite selon le portrait) et de Johnny · clip3</span></div><button type="button" class="copy" data-t="p4">Copier</button></div><pre id="p4">Modern Japanese sports anime style, clean cel shading, bold ink outlines, expressive eyes, dramatic lighting, rich saturated colors, subtle film grain, vertical 9:16 format, no text, no logos, no brand marks.
+
+Use exactly the face of KEANU (number 8) and the face of JOHNNY (number 3) from the portraits I gave you earlier. At the edge of the penalty area, in the rain, Keanu, in a plain black football jersey with a white number 8 on the chest, black shorts and black socks, strikes the ball calmly with the inside of his foot, perfectly balanced, eyes locked on the bottom corner. Behind him, Johnny, in a plain black jersey with a white number 3, has just played the cut-back pass and watches, fist starting to rise. In the far background, a goalkeeper in a yellow jersey stretches too late. Dynamic diagonal composition, rain streaks, puddle reflections, epic moment. Two detailed faces only. No sponsor, no crest, no text.</pre></div></section>
+<section class="bloc"><h2>Les 3 clips animés · Gemini Vidéos</h2><p class="intro">Une fois les images faites : ouvre Gemini, outil Vidéos, <b>une nouvelle conversation par clip</b>. Ajoute l'image indiquée, colle le prompt, lance, puis télécharge la vidéo. Nomme-les clip1, clip2, clip3 et envoie-les-moi avec les images et la voix. Si un clip ne sort pas, pas grave : le plan sera monté avec son image et les effets.</p><div class="prompt"><div class="ptete"><div><b>clip1 · plans 01 et 05 · une seconde</b><span>À partir de l&#x27;image N1</span></div><button type="button" class="copy" data-t="p5">Copier</button></div><pre id="p5">Keep the exact anime style and faces. The ball slams into the back of the net and the soaked netting ripples violently, spraying water, while the players in black jerseys in the foreground freeze, then slowly lower their heads in disbelief as the rain pours down. Slow camera push-in from behind the players toward the goal. No text, no speech, no music.</pre></div><div class="prompt"><div class="ptete"><div><b>clip2 · plan 06 · le coup franc de Nicolas</b><span>À partir de l&#x27;image N2</span></div><button type="button" class="copy" data-t="p6">Copier</button></div><pre id="p6">Keep the exact anime style and faces. The player strikes the free kick with full power: water explodes from the grass, the ball curls over the wall of red players and flies toward the goal through the rain. Low camera that starts on the boot, then whips up and follows the ball in slow motion. No text, no speech, no music.</pre></div><div class="prompt"><div class="ptete"><div><b>clip3 · plan 10 · le but de Keanu</b><span>À partir de l&#x27;image N5</span></div><button type="button" class="copy" data-t="p7">Copier</button></div><pre id="p7">Keep the exact anime style and faces. The player in number 8 side-foots the ball, it rolls fast across the wet grass into the bottom corner, then he turns and raises both arms while his teammate in number 3 runs toward him to celebrate. Slow-motion camera orbit around the scorer, rain drops sparkling. No text, no speech, no music.</pre></div></section>
+<section class="bloc"><h2>La voix off</h2><p class="intro">À coller en une seule génération. Garde les lignes vides entre les paragraphes : elles servent au découpage par plan.</p><div class="prompt"><div class="ptete"><div><b>Voix off complète · ElevenLabs</b><span>Fred - Radio Host · Eleven v4 · stabilité 30 · similarité 75 · Français · en une seule génération</span></div><button type="button" class="copy" data-t="p8">Copier</button></div><pre id="p8">[whispers] Une seconde. [dramatic] C&#x27;est le temps qu&#x27;il faut pour cligner des yeux… [short pause] [serious] ou pour encaisser un but.
+
+[mysterious] Précédemment… un lob magique, puis deux buts encaissés en six minutes.
+
+[dramatic] Vingt-neuf novembre. Pierrelaye. Il pleut. [serious] On reçoit les derniers. Sur le papier, c&#x27;est facile. [short pause] [amused] Mais le papier a pris la pluie.
+
+[serious] Douze Pingouins au départ. [dramatic] Vingtième minute… Tom sort, blessé. [amused] Le joueur-entraîneur devient entraîneur tout court. [tense] Mi-temps : zéro à un.
+
+[tense] Retour des vestiaires… [short pause] [dramatic] une seconde plus tard : zéro à deux. [amused] Le chrono n&#x27;avait même pas démarré.
+
+[mysterious] Alors le petit nouveau s&#x27;avance. Nicolas. [serious] Objectif de la saison : tenir dix minutes sans chercher son souffle. [intense] Objectif du jour : faire trembler un gardien.
+
+[excited] Le gardien repousse… [short pause] mais l&#x27;homme du dimanche avait tout suivi. Vincent ! [shouting] Un à deux !
+
+[tense] Mais à onze, sous la pluie, chaque mètre pèse une tonne. [sad] Un à trois. Un à quatre.
+
+[dramatic] Et pourtant… Kevin. [intense] Le Soldat absolu casse une ligne entière. [excited] Huit poumons. Zéro frein. Profondeur pour Johnny…
+
+[intense] Flash… ou presque : remise en retrait. [dramatic] Keanu. Plat du pied, sécurité. [shouting] Deux à quatre ! [amused] Il ne plaque plus… il accompagne fermement.
+
+[proud] Défaite. Soixante-dix minutes à onze. [serious] Mais ici, on perd un ballon ? On s&#x27;encourage. [excited] On marque ? [short pause] On s&#x27;encourage… encore plus fort.
+
+[dramatic] Prochain chapitre : Saint-Brice. Dimanche six décembre, neuf heures trente, à la maison. [whispers] Abonne-toi… on se retrouve au prochain épisode.</pre></div></section>
+<section class="bloc"><h2>Publication</h2><div class="prompt"><div class="ptete"><div><b>Légende TikTok et Instagram</b></div><button type="button" class="copy" data-t="p9">Copier</button></div><pre id="p9">Un but encaissé en une seconde, onze Pingouins pendant 70 minutes sous la pluie… et une équipe qui s&#x27;encourage jusqu&#x27;au bout. 🐧 Épisode 3 : Cosmo Taverny.
+#LesPingouins #FootAmateur #Anime #FootballAnime #CDM</pre></div><div class="rappel">Programme à 18h sur TikTok et Instagram, avec l'étiquette « Contenu généré par IA ».</div></section>
+<div class="fin"><strong>À suivre…</strong>Épisode 4 : Saint-Brice · dimanche 6 décembre · 9h30 · à la maison<br>@lespingouinscdm</div>
+</div><script>(function(){
+var btns=document.querySelectorAll('.seg button');
+btns.forEach(function(b){b.addEventListener('click',function(){document.body.setAttribute('data-mode',b.dataset.m);
+btns.forEach(function(x){x.setAttribute('aria-pressed',String(x===b));});});});
+document.querySelectorAll('.copy').forEach(function(b){b.addEventListener('click',function(){
+var t=document.getElementById(b.dataset.t).textContent;
+function ok(){b.textContent='Copié ✓';setTimeout(function(){b.textContent='Copier';},1500);}
+function fb(){var ta=document.createElement('textarea');ta.value=t;document.body.appendChild(ta);ta.select();try{document.execCommand('copy');ok();}catch(x){}document.body.removeChild(ta);}
+if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t).then(ok,fb);}else fb();});});
+})();</script></body></html>
