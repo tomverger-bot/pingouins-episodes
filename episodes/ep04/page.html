@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Les Pingouins — Épisode 4 : Saint-Brice</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow:wght@400;500;600&family=Barlow+Condensed:wght@600;700;800&display=swap" rel="stylesheet">
+<style>
+/* Univers unique sombre : nuit d'anime, or du club, sous-titres jaunes comme sur TikTok.
+   Mise en page : en-tête, sélecteur de lecture, 4 actes en colonne, scènes en cartes. */
+:root{
+  color-scheme:dark;
+  --nuit:#0a0f1a;
+  --encre:#121a2b;
+  --bord:#26324a;
+  --or:#e8b84b;
+  --sous-titre:#ffe14d;
+  --craie:#eef1f6;
+  --doux:#9aa6bd;
+  --rouge:#e0483a;
+  --vert:#2d9b56;
+  --titre:"Bebas Neue","Arial Narrow",Impact,sans-serif;
+  --cond:"Barlow Condensed","Arial Narrow",sans-serif;
+  --corps:"Barlow",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{background:var(--nuit);color:var(--craie);font-family:var(--corps);font-size:16px;line-height:1.55}
+.page{max-width:980px;margin:0 auto;padding:0 16px 64px}
+
+header{position:relative;overflow:hidden;padding:44px 0 28px;text-align:center}
+header::before{content:"";position:absolute;inset:-40%;background:repeating-conic-gradient(from 0deg at 50% 60%,rgba(232,184,75,.07) 0deg 2deg,transparent 2deg 9deg);pointer-events:none}
+.kicker{position:relative;font-family:var(--cond);font-weight:700;letter-spacing:.22em;text-transform:uppercase;color:var(--or);font-size:13px}
+h1{position:relative;font-family:var(--titre);font-weight:400;font-size:clamp(52px,13vw,104px);line-height:.92;letter-spacing:.02em;margin:8px 0 10px;text-wrap:balance}
+h1 span{color:var(--or)}
+.devise{position:relative;font-family:var(--cond);font-weight:700;font-size:clamp(18px,4.4vw,24px);color:var(--sous-titre);text-shadow:0 0 1px #000,0 2px 0 #000,2px 0 0 #000,-2px 0 0 #000,0 -2px 0 #000}
+.stats{position:relative;display:flex;justify-content:center;flex-wrap:wrap;gap:8px;margin-top:20px}
+.stat{border:1px solid var(--bord);background:rgba(18,26,43,.8);border-radius:999px;padding:6px 14px;font-family:var(--cond);font-weight:600;font-size:14px;color:var(--doux);font-variant-numeric:tabular-nums}
+.stat b{color:var(--craie);font-weight:700}
+
+.mode{position:sticky;top:0;z-index:5;background:linear-gradient(var(--nuit) 75%,rgba(10,15,26,0));padding:12px 0 16px;display:flex;justify-content:center}
+.seg{display:inline-flex;border:1px solid var(--bord);border-radius:999px;background:var(--encre);padding:4px;gap:4px}
+.seg button{font-family:var(--cond);font-weight:700;font-size:15px;letter-spacing:.04em;color:var(--doux);background:transparent;border:0;border-radius:999px;min-height:40px;padding:0 16px;cursor:pointer}
+.seg button[aria-pressed="true"]{background:var(--or);color:#1b1405}
+.seg button:focus-visible{outline:2px solid var(--sous-titre);outline-offset:2px}
+
+.acte{margin-top:36px}
+.acte-tete{display:flex;align-items:baseline;gap:12px;border-bottom:2px solid var(--or);padding-bottom:8px;margin-bottom:16px}
+.acte-num{font-family:var(--titre);font-size:20px;color:var(--or);letter-spacing:.08em;white-space:nowrap}
+.acte h2{font-family:var(--titre);font-weight:400;font-size:clamp(30px,7vw,42px);letter-spacing:.03em;line-height:1}
+.acte.sombre .acte-tete{border-color:var(--rouge)}
+.acte.sombre .acte-num{color:var(--rouge)}
+
+.scenes{display:flex;flex-direction:column;gap:12px}
+.scene{display:grid;grid-template-columns:72px minmax(0,1fr) minmax(0,1fr);border:1px solid var(--bord);border-radius:14px;background:var(--encre);overflow:hidden}
+.num{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;background:#0d1422;border-right:1px solid var(--bord);padding:12px 6px}
+.num strong{font-family:var(--titre);font-weight:400;font-size:30px;line-height:1;color:var(--craie);font-variant-numeric:tabular-nums}
+.tag{font-family:var(--cond);font-weight:700;font-size:11px;letter-spacing:.06em;text-transform:uppercase;border-radius:999px;padding:2px 8px;white-space:nowrap}
+.tag.fixe{background:#1d2a42;color:var(--doux)}
+.tag.veo{background:var(--or);color:#1b1405}
+.tag.carte{background:#2a1f3d;color:#cdb8ff}
+.vu,.vo{padding:14px 16px}
+.lab{font-family:var(--cond);font-weight:700;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--doux);margin-bottom:6px}
+.vu p{color:#cfd6e4;font-size:15px}
+.vo{background:#05070d;border-left:1px solid var(--bord)}
+.vo p{font-family:var(--cond);font-weight:700;font-size:19px;line-height:1.35;color:var(--sous-titre);text-shadow:0 0 1px #000,0 2px 0 #000,2px 0 0 #000,-2px 0 0 #000,0 -2px 0 #000}
+.cri{display:inline-block;margin-top:10px;background:var(--craie);color:#0a0f1a;font-family:var(--titre);font-size:22px;letter-spacing:.04em;padding:2px 12px;border-radius:12px 12px 12px 2px;transform:rotate(-2deg)}
+.nom{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 10px;margin-bottom:6px}
+.nom b{font-family:var(--titre);font-weight:400;font-size:34px;line-height:1;letter-spacing:.03em;color:var(--craie)}
+.nom i{font-style:normal;font-family:var(--cond);font-weight:700;font-size:15px;color:var(--or);text-transform:uppercase;letter-spacing:.06em}
+.scene.carte{border-color:#3a2d55}
+
+body[data-mode="vo"] .vu,body[data-mode="vo"] .num .tag{display:none}
+body[data-mode="vo"] .scene{grid-template-columns:72px minmax(0,1fr)}
+body[data-mode="vo"] .vo{border-left:0}
+body[data-mode="vu"] .vo{display:none}
+body[data-mode="vu"] .scene{grid-template-columns:72px minmax(0,1fr)}
+
+.fin{margin-top:40px;text-align:center;border:1px dashed var(--bord);border-radius:14px;padding:22px 16px;color:var(--doux);font-size:15px}
+.fin strong{display:block;font-family:var(--titre);font-weight:400;font-size:30px;color:var(--or);letter-spacing:.04em;margin-bottom:4px}
+
+@media (max-width:640px){
+  .scene,body[data-mode] .scene{grid-template-columns:56px minmax(0,1fr)}
+  .num{grid-row:span 2}
+  .num strong{font-size:24px}
+  .vo{border-left:0;border-top:1px solid var(--bord)}
+  body[data-mode="vo"] .vo,body[data-mode="vu"] .vu{border-top:0}
+  body[data-mode] .num{grid-row:auto}
+  body[data-mode="tout"] .num{grid-row:span 2}
+  .vo p{font-size:18px}
+}
+@media (prefers-reduced-motion:reduce){*{scroll-behavior:auto}}
+
+.bloc{margin-top:40px}
+.bloc h2{font-family:var(--titre);font-weight:400;font-size:clamp(30px,7vw,42px);letter-spacing:.03em;border-bottom:2px solid var(--or);padding-bottom:8px;margin-bottom:16px}
+.bloc p.intro{color:var(--doux);font-size:15px;margin-bottom:14px}
+.prompt{border:1px solid var(--bord);border-radius:14px;background:var(--encre);margin-bottom:12px;overflow:hidden}
+.ptete{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 14px;border-bottom:1px solid var(--bord)}
+.ptete b{display:block;font-family:var(--cond);font-weight:700;font-size:17px}
+.ptete span{display:block;color:var(--or);font-size:13px;font-family:var(--cond);font-weight:600}
+.copy{flex:none;font-family:var(--cond);font-weight:700;font-size:14px;background:var(--or);color:#1b1405;border:0;border-radius:999px;min-height:40px;padding:0 16px;cursor:pointer}
+.copy:focus-visible{outline:2px solid var(--sous-titre);outline-offset:2px}
+.prompt pre{white-space:pre-wrap;word-break:break-word;font:14px/1.5 ui-monospace,SFMono-Regular,Menlo,monospace;color:#cfd6e4;padding:14px;margin:0;background:#05070d}
+.tag.reuse{background:#173527;color:#8fe0ae}
+.rappel{margin-top:12px;border:1px dashed var(--or);border-radius:12px;padding:12px 14px;color:var(--craie);font-size:15px}
+</style></head>
+<body data-mode="tout"><div class="page">
+<header><div class="kicker">FC Pierrelaye CDM · J7 · dimanche 6 décembre 2026</div>
+<h1>Épisode 4<br><span>Saint-Brice</span></h1>
+<p class="devise">« Thomas joue mieux… quand il a mal dormi. »</p>
+<div class="stats"><span class="stat"><b>17</b> plans</span><span class="stat"><b>8</b> nouvelles images</span>
+<span class="stat">≈ <b>2 min 05</b></span></div></header>
+<nav class="mode" aria-label="Mode de lecture"><div class="seg" role="group">
+<button type="button" data-m="tout" aria-pressed="true">Tout</button><button type="button" data-m="vo" aria-pressed="false">Voix off</button>
+<button type="button" data-m="vu" aria-pressed="false">À l'écran</button></div></nav>
+<main><section class="acte"><div class="acte-tete"><span class="acte-num">Acte 1</span><h2>Le réveil difficile</h2></div><div class="scenes"><article class="scene"><div class="num"><strong>01</strong><span class="tag veo">Clip animé</span></div><div class="vu"><div class="lab">À l'écran</div><p>Clip animé (clip1, début) · Thomas (11) frappe, le ballon monte en cloche au-dessus du gardien.</p></div><div class="vo"><div class="lab">Voix off</div><p>Trente-cinq mètres. Un lob. Encore.  Mais cette fois… ce n&#x27;est pas Ayrton.</p></div></article><article class="scene"><div class="num"><strong>02</strong><span class="tag reuse">Image réutilisée</span></div><div class="vu"><div class="lab">À l'écran</div><p>Précédemment : la lune rouge sous la pluie (pilote 10). 2-4 à l&#x27;écran.</p></div><div class="vo"><div class="lab">Voix off</div><p>Précédemment… Taverny. Deux à quatre.  On a décidé de ne jamais en reparler. Jamais.</p></div></article><article class="scene"><div class="num"><strong>03</strong><span class="tag reuse">Image réutilisée</span></div><div class="vu"><div class="lab">À l'écran</div><p>Le terrain du Haut à l&#x27;aube (pilote 01).</p></div><div class="vo"><div class="lab">Voix off</div><p>Six décembre. Pierrelaye. Saint-Brice vient à la maison.  Et la journée commence… mal.</p></div></article><article class="scene"><div class="num"><strong>04</strong><span class="tag fixe">Nouvelle image</span></div><div class="vu"><div class="lab">À l'écran</div><p>N2 · Nicolas F. sous la couette, le téléphone à la main, au petit matin. « 8H00 » à l&#x27;écran.</p></div><div class="vo"><div class="lab">Voix off</div><p>Huit heures. Premier message du groupe : Nicolas est fatigué. Le petit nouveau… nous pose un lapin.</p></div></article><article class="scene"><div class="num"><strong>05</strong><span class="tag fixe">Nouvelle image</span></div><div class="vu"><div class="lab">À l'écran</div><p>N3 · Thomas enfoui sous la couette, le téléphone qui vibre sans arrêt sur la table de nuit.</p></div><div class="vo"><div class="lab">Voix off</div><p>Au stade, un autre vide : Thomas. Une soirée un peu trop longue avec Keanu. Keanu, lui, est là. Il assume. Thomas… n&#x27;arrive pas à se lever.</p></div></article><article class="scene"><div class="num"><strong>06</strong><span class="tag reuse">Image réutilisée</span></div><div class="vu"><div class="lab">À l'écran</div><p>Tom, regard doré (pilote 03), le téléphone à l&#x27;oreille dans l&#x27;histoire.</p></div><div class="vo"><div class="lab">Voix off</div><p>Tom appelle. Encore. Et encore. Je dois vraiment venir ? Oui. Tu dois vraiment venir.</p></div></article></div></section><section class="acte"><div class="acte-tete"><span class="acte-num">Acte 2</span><h2>Les renforts</h2></div><div class="scenes"><article class="scene"><div class="num"><strong>07</strong><span class="tag fixe">Nouvelle image</span></div><div class="vu"><div class="lab">À l'écran</div><p>N4 · Zach, le renfort, file sur son couloir à pleine vitesse (visage inventé, pas de photo).</p></div><div class="vo"><div class="lab">Voix off</div><p>Heureusement, un renfort débarque : Zach. Venu dépanner. Notre Nuno Mendes à nous. Un but fabuleux… et un semi-marathon dans les jambes.</p></div></article><article class="scene"><div class="num"><strong>08</strong><span class="tag fixe">Nouvelle image</span></div><div class="vu"><div class="lab">À l'écran</div><p>N5 · Jehan, l&#x27;ancien, propulsé numéro 9, frappe au but. « DOUBLÉ » à l&#x27;écran.</p></div><div class="vo"><div class="lab">Voix off</div><p>Devant, une surprise : Jehan, l&#x27;ancien, propulsé numéro 9. Et l&#x27;ancien… en plante deux !</p></div></article><article class="scene"><div class="num"><strong>09</strong><span class="tag veo">Clip animé</span></div><div class="vu"><div class="lab">À l'écran</div><p>Clip animé (clip2) · Kilian (1) s&#x27;envole et sort le ballon du bout des gants. « GOAT » à l&#x27;écran.</p></div><div class="vo"><div class="lab">Voix off</div><p>Dans les cages : Kiki. Le GOAT. Des parades, en veux-tu, en voilà. Des sorties qui font peur aux adversaires.</p></div></article></div></section><section class="acte"><div class="acte-tete"><span class="acte-num">Acte 3</span><h2>Thomas débarque</h2></div><div class="scenes"><article class="scene"><div class="num"><strong>10</strong><span class="tag fixe">Nouvelle image</span></div><div class="vu"><div class="lab">À l'écran</div><p>N7 · Thomas (11) arrive enfin au bord du terrain, mal réveillé, capuche sur la tête.</p></div><div class="vo"><div class="lab">Voix off</div><p>Deuxième mi-temps. Thomas débarque enfin. Et Tom entre en jeu. Plus de genoux, plus d&#x27;ischios… plus rien.</p></div></article><article class="scene"><div class="num"><strong>11</strong><span class="tag reuse">Image réutilisée</span></div><div class="vu"><div class="lab">À l'écran</div><p>Tom lance Thomas dans le dos de la défense (image N2 de l&#x27;épisode 2).</p></div><div class="vo"><div class="lab">Voix off</div><p>Mais deux passes dans le dos de la défense. Comme à chaque match. Deux passes de Tom… deux buts de Thomas !</p></div></article><article class="scene"><div class="num"><strong>12</strong><span class="tag veo">Clip animé</span></div><div class="vu"><div class="lab">À l'écran</div><p>Clip animé (clip1, suite) · le lob de Thomas retombe au fond. « 35 M » à l&#x27;écran.</p></div><div class="vo"><div class="lab">Voix off</div><p>Dont un lob de trente-cinq mètres. Et une passe décisive en prime.  Conclusion : Thomas joue mieux… quand il a mal dormi.</p></div></article></div></section><section class="acte"><div class="acte-tete"><span class="acte-num">Acte 4</span><h2>Tout le monde a tout donné</h2></div><div class="scenes"><article class="scene"><div class="num"><strong>13</strong><span class="tag veo">Clip animé</span></div><div class="vu"><div class="lab">À l'écran</div><p>Clip animé (clip3) · Nico (4) enchaîne une roulette légendaire. « ROULETTE » à l&#x27;écran.</p></div><div class="vo"><div class="lab">Voix off</div><p>Et tout le monde a tout donné. Keanu, un marathon. Sam, un deuxième semi-marathon. Vincent, partout, tout le temps. Et Nico… et ses roulettes légendaires.</p></div></article><article class="scene"><div class="num"><strong>14</strong><span class="tag reuse">Image réutilisée</span></div><div class="vu"><div class="lab">À l'écran</div><p>Kevin et la défense qui monte (pilote 07).</p></div><div class="vo"><div class="lab">Voix off</div><p>Erwann, soixante-dix minutes en boitant. Kevin, l&#x27;ischio qui tire. Ayrton, une cheville en moins… mais il a épuisé tout le monde. Les adversaires… et ses coéquipiers.</p></div></article><article class="scene"><div class="num"><strong>15</strong><span class="tag reuse">Image réutilisée</span></div><div class="vu"><div class="lab">À l'écran</div><p>Le bord du terrain : François au drapeau (image N10 de l&#x27;épisode 2).</p></div><div class="vo"><div class="lab">Voix off</div><p>Et sur la touche, comme toujours… François, drapeau à la main.</p></div></article></div></section><section class="acte"><div class="acte-tete"><span class="acte-num">Acte 5</span><h2>Le retour</h2></div><div class="scenes"><article class="scene"><div class="num"><strong>16</strong><span class="tag reuse">Image réutilisée</span></div><div class="vu"><div class="lab">À l'écran</div><p>La célébration des Pingouins (pilote 09). 6-2 à l&#x27;écran.</p></div><div class="vo"><div class="lab">Voix off</div><p>Coup de sifflet final. Six à deux. Les Pingouins sont de retour !</p></div></article><article class="scene"><div class="num"><strong>17</strong><span class="tag reuse">Image réutilisée</span></div><div class="vu"><div class="lab">À l'écran</div><p>Le stade de Pierrelaye au soleil (pilote 18).</p></div><div class="vo"><div class="lab">Voix off</div><p>Dimanche prochain, pas de match. Mais le prochain chapitre… arrive bientôt.  Si t&#x27;as kiffé, like et abonne-toi. On se retrouve au prochain épisode.</p></div></article></div></section></main>
+<section class="bloc"><h2>Les 8 nouvelles images · Gemini</h2>
+<p class="intro">À coller une par une dans ta conversation Gemini qui a les portraits. Nomme-les N1, N2… et envoie-les-moi. Les autres plans reprennent des images existantes.</p><div class="prompt"><div class="ptete"><div><b>N1 · plans 01 et 12 · le lob de Thomas</b><span>Portrait de Thomas · sert aussi au clip1</span></div><button type="button" class="copy" data-t="p0">Copier</button></div><pre id="p0">Modern Japanese sports anime style, clean cel shading, bold ink outlines, expressive eyes, dramatic lighting, rich saturated colors, subtle film grain, vertical 9:16 format, no text, no logos, no brand marks.
+
+Our team wears plain black football jerseys with white numbers on the chest, black shorts, black socks, no sponsor, no crest. Opponents wear plain dark red jerseys; their goalkeeper wears yellow. Use exactly the face of THOMAS (number 11) from the portrait I gave you earlier. From 35 meters out, Thomas has just chipped the ball with perfect technique, body leaning back, kicking leg high. The ball flies in a high glowing golden arc toward the goal, far over a goalkeeper in yellow who backpedals desperately off his line. Wide shot from behind and slightly to the side of Thomas so his face is visible in profile, light rays through grey clouds, epic slow-motion feeling. Only Thomas&#x27;s face is detailed.</pre></div><div class="prompt"><div class="ptete"><div><b>N2 · plan 04 · Nicolas F., 8h du matin</b><span>Portrait de Nicolas F.</span></div><button type="button" class="copy" data-t="p1">Copier</button></div><pre id="p1">Modern Japanese sports anime style, clean cel shading, bold ink outlines, expressive eyes, dramatic lighting, rich saturated colors, subtle film grain, vertical 9:16 format, no text, no logos, no brand marks.
+
+Use exactly the face of NICOLAS (number 19) from the portrait I gave you earlier. Comic anime scene: early morning, pale winter light through the curtains. Nicolas lies in bed buried under a thick duvet, only his sleepy face and one hand sticking out, holding his smartphone and typing a message with a tired, guilty little smile. On the bedside table, an alarm clock and a black football jersey with the number 19 neatly folded, untouched. Cozy, funny mood. No readable text on the phone screen or the clock.</pre></div><div class="prompt"><div class="ptete"><div><b>N3 · plan 05 · Thomas ne se lève pas</b><span>Portrait de Thomas</span></div><button type="button" class="copy" data-t="p2">Copier</button></div><pre id="p2">Modern Japanese sports anime style, clean cel shading, bold ink outlines, expressive eyes, dramatic lighting, rich saturated colors, subtle film grain, vertical 9:16 format, no text, no logos, no brand marks.
+
+Use exactly the face of THOMAS (number 11) from the portrait I gave you earlier. Comic anime scene in a dim bedroom on a Sunday morning: Thomas is completely buried under his duvet, only his tousled hair and one arm hanging out of the bed. On the bedside table, his smartphone vibrates violently with comic vibration lines and a glowing screen, call after call. A black football jersey with the number 11 lies crumpled on the floor. Exaggerated sleepy aura, humorous mood. No bottles, no readable text on the phone screen.</pre></div><div class="prompt"><div class="ptete"><div><b>N4 · plan 07 · Zach, le renfort</b><span>Pas de photo de Zach : visage inventé, ce n&#x27;est pas grave</span></div><button type="button" class="copy" data-t="p3">Copier</button></div><pre id="p3">Modern Japanese sports anime style, clean cel shading, bold ink outlines, expressive eyes, dramatic lighting, rich saturated colors, subtle film grain, vertical 9:16 format, no text, no logos, no brand marks.
+
+Our team wears plain black football jerseys with white numbers on the chest, black shorts, black socks, no sponsor, no crest. Opponents wear plain dark red jerseys; their goalkeeper wears yellow. A friendly reinforcement player in a plain black jersey sprints down the left flank of a wet grass pitch at full speed, ball at his feet, leaving opponents in dark red behind him, determined smile, sweat flying, long speed lines showing endless stamina. Dynamic low angle, grey Sunday morning sky, heroic shonen energy. No visible number on his shirt.</pre></div><div class="prompt"><div class="ptete"><div><b>N5 · plan 08 · le doublé de Jehan</b><span>Portrait de Jehan · numéro 9 à confirmer</span></div><button type="button" class="copy" data-t="p4">Copier</button></div><pre id="p4">Modern Japanese sports anime style, clean cel shading, bold ink outlines, expressive eyes, dramatic lighting, rich saturated colors, subtle film grain, vertical 9:16 format, no text, no logos, no brand marks.
+
+Our team wears plain black football jerseys with white numbers on the chest, black shorts, black socks, no sponsor, no crest. Opponents wear plain dark red jerseys; their goalkeeper wears yellow. Use exactly the face of JEHAN (number 9) from the portrait I gave you earlier. Inside the box, Jehan strikes the ball first time with elegant technique, the ball rocketing into the top corner past a diving goalkeeper in yellow, net bulging. Jehan&#x27;s face shows calm veteran confidence with a tiny smile. Dramatic low angle, speed lines, splash of wet grass. Only Jehan&#x27;s face is detailed.</pre></div><div class="prompt"><div class="ptete"><div><b>N6 · plan 09 · Kiki le GOAT</b><span>Portrait de Kilian · clip2</span></div><button type="button" class="copy" data-t="p5">Copier</button></div><pre id="p5">Modern Japanese sports anime style, clean cel shading, bold ink outlines, expressive eyes, dramatic lighting, rich saturated colors, subtle film grain, vertical 9:16 format, no text, no logos, no brand marks.
+
+Use exactly the face of KILIAN (number 1) from the portrait I gave you earlier. Kilian, the goalkeeper, in a green long-sleeve goalkeeper jersey with the number 1, black shorts and black socks, flies through the air at full stretch and pushes a powerful shot away with his fingertips, the ball deflecting past the post. His face shows fierce concentration. Opponents in dark red in the background, faces not detailed. Low camera angle, explosive speed lines, water spraying from his gloves, epic heroic moment.</pre></div><div class="prompt"><div class="ptete"><div><b>N7 · plan 10 · Thomas débarque</b><span>Portrait de Thomas</span></div><button type="button" class="copy" data-t="p6">Copier</button></div><pre id="p6">Modern Japanese sports anime style, clean cel shading, bold ink outlines, expressive eyes, dramatic lighting, rich saturated colors, subtle film grain, vertical 9:16 format, no text, no logos, no brand marks.
+
+Use exactly the face of THOMAS (number 11) from the portrait I gave you earlier. Comic anime scene at the edge of a grass football pitch at half-time: Thomas arrives late, walking slowly toward the touchline with a hoodie pulled over his head on top of his black jersey with the number 11, half-closed sleepy eyes, holding his football boots in one hand. Behind him, a few teammates in black jerseys, faces not detailed, turn around in disbelief. Grey sky, humorous mood. No bottles.</pre></div><div class="prompt"><div class="ptete"><div><b>N8 · plan 13 · la roulette de Nico</b><span>Portrait de Nico · clip3</span></div><button type="button" class="copy" data-t="p7">Copier</button></div><pre id="p7">Modern Japanese sports anime style, clean cel shading, bold ink outlines, expressive eyes, dramatic lighting, rich saturated colors, subtle film grain, vertical 9:16 format, no text, no logos, no brand marks.
+
+Our team wears plain black football jerseys with white numbers on the chest, black shorts, black socks, no sponsor, no crest. Opponents wear plain dark red jerseys; their goalkeeper wears yellow. Use exactly the face of NICO (number 4) from the portrait I gave you earlier. In midfield on a wet pitch, Nico performs a perfect 360-degree roulette turn over the ball, spinning around an opponent in dark red who lunges and misses. Circular motion lines around Nico, water spraying, a proud, focused expression. Dynamic low angle, epic shonen energy. Only Nico&#x27;s face is detailed.</pre></div></section>
+<section class="bloc"><h2>Les 3 clips animés · Gemini Vidéos</h2><p class="intro">Une fois les images faites : ouvre Gemini, outil Vidéos, <b>une nouvelle conversation par clip</b>. Ajoute l'image indiquée, colle le prompt, lance, puis télécharge la vidéo. Nomme-les clip1, clip2, clip3 et envoie-les-moi avec les images et la voix. Si un clip ne sort pas, pas grave : le plan sera monté avec son image et les effets.</p><div class="prompt"><div class="ptete"><div><b>clip1 · plans 01 et 12 · le lob de Thomas</b><span>À partir de l&#x27;image N1</span></div><button type="button" class="copy" data-t="p8">Copier</button></div><pre id="p8">Keep the exact anime style and faces. The ball rises in a high golden arc, slowly drops over the backpedalling goalkeeper and falls into the net, the net ripples. The camera follows the ball in slow motion from behind the shooter, then pushes in toward the goal. No text, no speech, no music.</pre></div><div class="prompt"><div class="ptete"><div><b>clip2 · plan 09 · Kiki le GOAT</b><span>À partir de l&#x27;image N6</span></div><button type="button" class="copy" data-t="p9">Copier</button></div><pre id="p9">Keep the exact anime style and faces. The goalkeeper flies through the air in slow motion and tips the ball away with his fingertips, the ball spins past the post, water bursts from his gloves, then he lands on the grass and immediately looks up, fierce. Camera slowly orbits around the save. No text, no speech, no music.</pre></div><div class="prompt"><div class="ptete"><div><b>clip3 · plan 13 · la roulette de Nico</b><span>À partir de l&#x27;image N8</span></div><button type="button" class="copy" data-t="p10">Copier</button></div><pre id="p10">Keep the exact anime style and faces. The player spins a full 360-degree roulette over the ball, the opponent lunges and slides past him into the wet grass, then the player accelerates away with the ball, water spraying. Low camera tracking the spin, slight slow motion during the turn. No text, no speech, no music.</pre></div></section>
+<section class="bloc"><h2>La voix off</h2><p class="intro">À coller en une seule génération. Garde les lignes vides entre les paragraphes : elles servent au découpage par plan.</p><div class="prompt"><div class="ptete"><div><b>Voix off complète · ElevenLabs</b><span>Fred - Radio Host · Eleven v4 · stabilité 30 · similarité 75 · Français · en une seule génération</span></div><button type="button" class="copy" data-t="p11">Copier</button></div><pre id="p11">[whispers] Trente-cinq mètres. [dramatic] Un lob. Encore. [short pause] [amused] Mais cette fois… ce n&#x27;est pas Ayrton.
+
+[mysterious] Précédemment… Taverny. Deux à quatre. [short pause] [serious] On a décidé de ne jamais en reparler. [whispers] Jamais.
+
+[dramatic] Six décembre. Pierrelaye. Saint-Brice vient à la maison. [short pause] [amused] Et la journée commence… mal.
+
+[serious] Huit heures. Premier message du groupe : Nicolas est fatigué. [amused] Le petit nouveau… nous pose un lapin.
+
+[tense] Au stade, un autre vide : Thomas. [amused] Une soirée un peu trop longue avec Keanu. Keanu, lui, est là. Il assume. [short pause] Thomas… n&#x27;arrive pas à se lever.
+
+[determined] Tom appelle. Encore. Et encore. [tired] Je dois vraiment venir ? [shouting] Oui. Tu dois vraiment venir.
+
+[excited] Heureusement, un renfort débarque : Zach. Venu dépanner. [proud] Notre Nuno Mendes à nous. [excited] Un but fabuleux… [amused] et un semi-marathon dans les jambes.
+
+[dramatic] Devant, une surprise : Jehan, l&#x27;ancien, propulsé numéro 9. [excited] Et l&#x27;ancien… en plante deux !
+
+[dramatic] Dans les cages : Kiki. Le GOAT. [excited] Des parades, en veux-tu, en voilà. [intense] Des sorties qui font peur aux adversaires.
+
+[dramatic] Deuxième mi-temps. Thomas débarque enfin. [serious] Et Tom entre en jeu. [amused] Plus de genoux, plus d&#x27;ischios… plus rien.
+
+[intense] Mais deux passes dans le dos de la défense. Comme à chaque match. [excited] Deux passes de Tom… [shouting] deux buts de Thomas !
+
+[dramatic] Dont un lob de trente-cinq mètres. Et une passe décisive en prime. [short pause] [amused] Conclusion : Thomas joue mieux… quand il a mal dormi.
+
+[proud] Et tout le monde a tout donné. Keanu, un marathon. Sam, un deuxième semi-marathon. Vincent, partout, tout le temps. [amused] Et Nico… et ses roulettes légendaires.
+
+[serious] Erwann, soixante-dix minutes en boitant. Kevin, l&#x27;ischio qui tire. [amused] Ayrton, une cheville en moins… mais il a épuisé tout le monde. Les adversaires… [laughs] et ses coéquipiers.
+
+[proud] Et sur la touche, comme toujours… François, drapeau à la main.
+
+[dramatic] Coup de sifflet final. Six à deux. [shouting] Les Pingouins sont de retour !
+
+[serious] Dimanche prochain, pas de match. [mysterious] Mais le prochain chapitre… arrive bientôt. [short pause] [excited] Si t&#x27;as kiffé, like et abonne-toi. [whispers] On se retrouve au prochain épisode.</pre></div></section>
+<section class="bloc"><h2>Publication</h2><div class="prompt"><div class="ptete"><div><b>Légende TikTok et Instagram</b></div><button type="button" class="copy" data-t="p12">Copier</button></div><pre id="p12">Un lapin à 8h, un réveil impossible, un renfort venu de nulle part… et un 6-2. 🐧 Épisode 4 : Saint-Brice.
+#LesPingouins #FootAmateur #Anime #FootballAnime #CDM</pre></div><div class="rappel">Programme à 18h sur TikTok et Instagram, avec l'étiquette « Contenu généré par IA ».</div></section>
+<div class="fin"><strong>À suivre…</strong>Pas de match le 13 décembre · prochain chapitre bientôt<br>@lespingouinscdm</div>
+</div><script>(function(){
+var btns=document.querySelectorAll('.seg button');
+btns.forEach(function(b){b.addEventListener('click',function(){document.body.setAttribute('data-mode',b.dataset.m);
+btns.forEach(function(x){x.setAttribute('aria-pressed',String(x===b));});});});
+document.querySelectorAll('.copy').forEach(function(b){b.addEventListener('click',function(){
+var t=document.getElementById(b.dataset.t).textContent;
+function ok(){b.textContent='Copié ✓';setTimeout(function(){b.textContent='Copier';},1500);}
+function fb(){var ta=document.createElement('textarea');ta.value=t;document.body.appendChild(ta);ta.select();try{document.execCommand('copy');ok();}catch(x){}document.body.removeChild(ta);}
+if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t).then(ok,fb);}else fb();});});
+})();</script></body></html>

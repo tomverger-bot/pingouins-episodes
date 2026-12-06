@@ -1,0 +1,360 @@
+{
+ "episode": 4,
+ "title": "Saint-Brice",
+ "match": "J7 06/12/2026 Pierrelaye 6-2 St Brice (Saint-Brice)",
+ "voice": "voix.mp3",
+ "output": "Les_Pingouins_E04.mp4",
+ "kicker": "FC Pierrelaye CDM · J7 · dimanche 6 décembre 2026",
+ "motto": "« Thomas joue mieux… quand il a mal dormi. »",
+ "next": "Pas de match le 13 décembre · prochain chapitre bientôt",
+ "music": {
+  "file": "assets/music/run_toward_tomorrow.mp3",
+  "start": 0
+ },
+ "cover": {
+  "image": "N1.jpg",
+  "kicker": "ÉPISODE 4",
+  "title": "Saint-Brice",
+  "subtitle": "Le réveil des Pingouins",
+  "output": "couverture_E04.jpg"
+ },
+ "caption": "Un lapin à 8h, un réveil impossible, un renfort venu de nulle part… et un 6-2. 🐧 Épisode 4 : Saint-Brice.\n#LesPingouins #FootAmateur #Anime #FootballAnime #CDM",
+ "acts": [
+  {
+   "label": "Acte 1",
+   "title": "Le réveil difficile",
+   "from": 1
+  },
+  {
+   "label": "Acte 2",
+   "title": "Les renforts",
+   "from": 7
+  },
+  {
+   "label": "Acte 3",
+   "title": "Thomas débarque",
+   "from": 10
+  },
+  {
+   "label": "Acte 4",
+   "title": "Tout le monde a tout donné",
+   "from": 13
+  },
+  {
+   "label": "Acte 5",
+   "title": "Le retour",
+   "from": 16
+  }
+ ],
+ "prompts": [
+  {
+   "title": "N1 · plans 01 et 12 · le lob de Thomas",
+   "note": "Portrait de Thomas · sert aussi au clip1",
+   "text": "Modern Japanese sports anime style, clean cel shading, bold ink outlines, expressive eyes, dramatic lighting, rich saturated colors, subtle film grain, vertical 9:16 format, no text, no logos, no brand marks.\n\nOur team wears plain black football jerseys with white numbers on the chest, black shorts, black socks, no sponsor, no crest. Opponents wear plain dark red jerseys; their goalkeeper wears yellow. Use exactly the face of THOMAS (number 11) from the portrait I gave you earlier. From 35 meters out, Thomas has just chipped the ball with perfect technique, body leaning back, kicking leg high. The ball flies in a high glowing golden arc toward the goal, far over a goalkeeper in yellow who backpedals desperately off his line. Wide shot from behind and slightly to the side of Thomas so his face is visible in profile, light rays through grey clouds, epic slow-motion feeling. Only Thomas's face is detailed."
+  },
+  {
+   "title": "N2 · plan 04 · Nicolas F., 8h du matin",
+   "note": "Portrait de Nicolas F.",
+   "text": "Modern Japanese sports anime style, clean cel shading, bold ink outlines, expressive eyes, dramatic lighting, rich saturated colors, subtle film grain, vertical 9:16 format, no text, no logos, no brand marks.\n\nUse exactly the face of NICOLAS (number 19) from the portrait I gave you earlier. Comic anime scene: early morning, pale winter light through the curtains. Nicolas lies in bed buried under a thick duvet, only his sleepy face and one hand sticking out, holding his smartphone and typing a message with a tired, guilty little smile. On the bedside table, an alarm clock and a black football jersey with the number 19 neatly folded, untouched. Cozy, funny mood. No readable text on the phone screen or the clock."
+  },
+  {
+   "title": "N3 · plan 05 · Thomas ne se lève pas",
+   "note": "Portrait de Thomas",
+   "text": "Modern Japanese sports anime style, clean cel shading, bold ink outlines, expressive eyes, dramatic lighting, rich saturated colors, subtle film grain, vertical 9:16 format, no text, no logos, no brand marks.\n\nUse exactly the face of THOMAS (number 11) from the portrait I gave you earlier. Comic anime scene in a dim bedroom on a Sunday morning: Thomas is completely buried under his duvet, only his tousled hair and one arm hanging out of the bed. On the bedside table, his smartphone vibrates violently with comic vibration lines and a glowing screen, call after call. A black football jersey with the number 11 lies crumpled on the floor. Exaggerated sleepy aura, humorous mood. No bottles, no readable text on the phone screen."
+  },
+  {
+   "title": "N4 · plan 07 · Zach, le renfort",
+   "note": "Pas de photo de Zach : visage inventé, ce n'est pas grave",
+   "text": "Modern Japanese sports anime style, clean cel shading, bold ink outlines, expressive eyes, dramatic lighting, rich saturated colors, subtle film grain, vertical 9:16 format, no text, no logos, no brand marks.\n\nOur team wears plain black football jerseys with white numbers on the chest, black shorts, black socks, no sponsor, no crest. Opponents wear plain dark red jerseys; their goalkeeper wears yellow. A friendly reinforcement player in a plain black jersey sprints down the left flank of a wet grass pitch at full speed, ball at his feet, leaving opponents in dark red behind him, determined smile, sweat flying, long speed lines showing endless stamina. Dynamic low angle, grey Sunday morning sky, heroic shonen energy. No visible number on his shirt."
+  },
+  {
+   "title": "N5 · plan 08 · le doublé de Jehan",
+   "note": "Portrait de Jehan · numéro 9 à confirmer",
+   "text": "Modern Japanese sports anime style, clean cel shading, bold ink outlines, expressive eyes, dramatic lighting, rich saturated colors, subtle film grain, vertical 9:16 format, no text, no logos, no brand marks.\n\nOur team wears plain black football jerseys with white numbers on the chest, black shorts, black socks, no sponsor, no crest. Opponents wear plain dark red jerseys; their goalkeeper wears yellow. Use exactly the face of JEHAN (number 9) from the portrait I gave you earlier. Inside the box, Jehan strikes the ball first time with elegant technique, the ball rocketing into the top corner past a diving goalkeeper in yellow, net bulging. Jehan's face shows calm veteran confidence with a tiny smile. Dramatic low angle, speed lines, splash of wet grass. Only Jehan's face is detailed."
+  },
+  {
+   "title": "N6 · plan 09 · Kiki le GOAT",
+   "note": "Portrait de Kilian · clip2",
+   "text": "Modern Japanese sports anime style, clean cel shading, bold ink outlines, expressive eyes, dramatic lighting, rich saturated colors, subtle film grain, vertical 9:16 format, no text, no logos, no brand marks.\n\nUse exactly the face of KILIAN (number 1) from the portrait I gave you earlier. Kilian, the goalkeeper, in a green long-sleeve goalkeeper jersey with the number 1, black shorts and black socks, flies through the air at full stretch and pushes a powerful shot away with his fingertips, the ball deflecting past the post. His face shows fierce concentration. Opponents in dark red in the background, faces not detailed. Low camera angle, explosive speed lines, water spraying from his gloves, epic heroic moment."
+  },
+  {
+   "title": "N7 · plan 10 · Thomas débarque",
+   "note": "Portrait de Thomas",
+   "text": "Modern Japanese sports anime style, clean cel shading, bold ink outlines, expressive eyes, dramatic lighting, rich saturated colors, subtle film grain, vertical 9:16 format, no text, no logos, no brand marks.\n\nUse exactly the face of THOMAS (number 11) from the portrait I gave you earlier. Comic anime scene at the edge of a grass football pitch at half-time: Thomas arrives late, walking slowly toward the touchline with a hoodie pulled over his head on top of his black jersey with the number 11, half-closed sleepy eyes, holding his football boots in one hand. Behind him, a few teammates in black jerseys, faces not detailed, turn around in disbelief. Grey sky, humorous mood. No bottles."
+  },
+  {
+   "title": "N8 · plan 13 · la roulette de Nico",
+   "note": "Portrait de Nico · clip3",
+   "text": "Modern Japanese sports anime style, clean cel shading, bold ink outlines, expressive eyes, dramatic lighting, rich saturated colors, subtle film grain, vertical 9:16 format, no text, no logos, no brand marks.\n\nOur team wears plain black football jerseys with white numbers on the chest, black shorts, black socks, no sponsor, no crest. Opponents wear plain dark red jerseys; their goalkeeper wears yellow. Use exactly the face of NICO (number 4) from the portrait I gave you earlier. In midfield on a wet pitch, Nico performs a perfect 360-degree roulette turn over the ball, spinning around an opponent in dark red who lunges and misses. Circular motion lines around Nico, water spraying, a proud, focused expression. Dynamic low angle, epic shonen energy. Only Nico's face is detailed."
+  }
+ ],
+ "clips": [
+  {
+   "title": "clip1 · plans 01 et 12 · le lob de Thomas",
+   "note": "À partir de l'image N1",
+   "text": "Keep the exact anime style and faces. The ball rises in a high golden arc, slowly drops over the backpedalling goalkeeper and falls into the net, the net ripples. The camera follows the ball in slow motion from behind the shooter, then pushes in toward the goal. No text, no speech, no music."
+  },
+  {
+   "title": "clip2 · plan 09 · Kiki le GOAT",
+   "note": "À partir de l'image N6",
+   "text": "Keep the exact anime style and faces. The goalkeeper flies through the air in slow motion and tips the ball away with his fingertips, the ball spins past the post, water bursts from his gloves, then he lands on the grass and immediately looks up, fierce. Camera slowly orbits around the save. No text, no speech, no music."
+  },
+  {
+   "title": "clip3 · plan 13 · la roulette de Nico",
+   "note": "À partir de l'image N8",
+   "text": "Keep the exact anime style and faces. The player spins a full 360-degree roulette over the ball, the opponent lunges and slides past him into the wet grass, then the player accelerates away with the ball, water spraying. Low camera tracking the spin, slight slow motion during the turn. No text, no speech, no music."
+  }
+ ],
+ "plans": [
+  {
+   "image": "N1.jpg",
+   "video": "clip1.mp4",
+   "kind": "veo",
+   "opts": {
+    "clip": [
+     0,
+     5
+    ]
+   },
+   "screen": "Clip animé (clip1, début) · Thomas (11) frappe, le ballon monte en cloche au-dessus du gardien.",
+   "lines": [
+    "Trente-cinq mètres.",
+    "Un lob. Encore.",
+    "Mais cette fois… ce n'est pas Ayrton."
+   ],
+   "voice": "[whispers] Trente-cinq mètres. [dramatic] Un lob. Encore. [short pause] [amused] Mais cette fois… ce n'est pas Ayrton."
+  },
+  {
+   "image": "assets/pilot/10.jpg",
+   "kind": "reuse",
+   "opts": {
+    "rain": 1
+   },
+   "screen": "Précédemment : la lune rouge sous la pluie (pilote 10). 2-4 à l'écran.",
+   "lines": [
+    "Précédemment… Taverny.",
+    "!! 2-4",
+    "On a décidé de ne jamais en reparler.",
+    "Jamais."
+   ],
+   "voice": "[mysterious] Précédemment… Taverny. Deux à quatre. [short pause] [serious] On a décidé de ne jamais en reparler. [whispers] Jamais."
+  },
+  {
+   "image": "assets/pilot/01.jpg",
+   "kind": "reuse",
+   "opts": {
+    "n": 1
+   },
+   "screen": "Le terrain du Haut à l'aube (pilote 01).",
+   "lines": [
+    "6 décembre. Pierrelaye.",
+    "Saint-Brice vient à la maison.",
+    "Et la journée commence… mal."
+   ],
+   "voice": "[dramatic] Six décembre. Pierrelaye. Saint-Brice vient à la maison. [short pause] [amused] Et la journée commence… mal."
+  },
+  {
+   "image": "N2.jpg",
+   "kind": "new",
+   "opts": {
+    "lines": true
+   },
+   "screen": "N2 · Nicolas F. sous la couette, le téléphone à la main, au petit matin. « 8H00 » à l'écran.",
+   "lines": [
+    "!! 8H00",
+    "Premier message du groupe :",
+    "Nicolas est fatigué.",
+    "Le petit nouveau… nous pose un lapin."
+   ],
+   "voice": "[serious] Huit heures. Premier message du groupe : Nicolas est fatigué. [amused] Le petit nouveau… nous pose un lapin."
+  },
+  {
+   "image": "N3.jpg",
+   "kind": "new",
+   "opts": {},
+   "screen": "N3 · Thomas enfoui sous la couette, le téléphone qui vibre sans arrêt sur la table de nuit.",
+   "lines": [
+    "Au stade, un autre vide : Thomas.",
+    "Une soirée un peu trop longue avec Keanu.",
+    "Keanu, lui, est là. Il assume.",
+    "Thomas… n'arrive pas à se lever."
+   ],
+   "voice": "[tense] Au stade, un autre vide : Thomas. [amused] Une soirée un peu trop longue avec Keanu. Keanu, lui, est là. Il assume. [short pause] Thomas… n'arrive pas à se lever."
+  },
+  {
+   "image": "assets/pilot/03.jpg",
+   "kind": "reuse",
+   "opts": {},
+   "screen": "Tom, regard doré (pilote 03), le téléphone à l'oreille dans l'histoire.",
+   "lines": [
+    "Tom appelle. Encore. Et encore.",
+    "Thomas : Je dois vraiment venir ?",
+    "Tom : Oui. Tu dois vraiment venir."
+   ],
+   "voice": "[determined] Tom appelle. Encore. Et encore. [tired] Je dois vraiment venir ? [shouting] Oui. Tu dois vraiment venir."
+  },
+  {
+   "image": "N4.jpg",
+   "kind": "new",
+   "opts": {
+    "lines": true
+   },
+   "screen": "N4 · Zach, le renfort, file sur son couloir à pleine vitesse (visage inventé, pas de photo).",
+   "lines": [
+    "Heureusement, un renfort débarque : Zach.",
+    "Venu dépanner. Notre Nuno Mendes à nous.",
+    "Un but fabuleux…",
+    "et un semi-marathon dans les jambes."
+   ],
+   "voice": "[excited] Heureusement, un renfort débarque : Zach. Venu dépanner. [proud] Notre Nuno Mendes à nous. [excited] Un but fabuleux… [amused] et un semi-marathon dans les jambes."
+  },
+  {
+   "image": "N5.jpg",
+   "kind": "new",
+   "opts": {
+    "shake": 1
+   },
+   "screen": "N5 · Jehan, l'ancien, propulsé numéro 9, frappe au but. « DOUBLÉ » à l'écran.",
+   "lines": [
+    "Devant, une surprise :",
+    "Jehan, l'ancien, propulsé numéro 9.",
+    "Et l'ancien… en plante deux !",
+    "!! DOUBLÉ"
+   ],
+   "voice": "[dramatic] Devant, une surprise : Jehan, l'ancien, propulsé numéro 9. [excited] Et l'ancien… en plante deux !"
+  },
+  {
+   "image": "N6.jpg",
+   "video": "clip2.mp4",
+   "kind": "veo",
+   "opts": {},
+   "screen": "Clip animé (clip2) · Kilian (1) s'envole et sort le ballon du bout des gants. « GOAT » à l'écran.",
+   "lines": [
+    "Dans les cages : Kiki.",
+    "!! LE GOAT",
+    "Des parades, en veux-tu, en voilà.",
+    "Des sorties qui font peur aux adversaires."
+   ],
+   "voice": "[dramatic] Dans les cages : Kiki. Le GOAT. [excited] Des parades, en veux-tu, en voilà. [intense] Des sorties qui font peur aux adversaires."
+  },
+  {
+   "image": "N7.jpg",
+   "kind": "new",
+   "opts": {},
+   "screen": "N7 · Thomas (11) arrive enfin au bord du terrain, mal réveillé, capuche sur la tête.",
+   "lines": [
+    "Deuxième mi-temps.",
+    "Thomas débarque enfin.",
+    "Et Tom entre en jeu.",
+    "Plus de genoux, plus d'ischios… plus rien."
+   ],
+   "voice": "[dramatic] Deuxième mi-temps. Thomas débarque enfin. [serious] Et Tom entre en jeu. [amused] Plus de genoux, plus d'ischios… plus rien."
+  },
+  {
+   "image": "../ep02/N2.jpg",
+   "kind": "reuse",
+   "opts": {
+    "lines": true
+   },
+   "screen": "Tom lance Thomas dans le dos de la défense (image N2 de l'épisode 2).",
+   "lines": [
+    "Mais deux passes dans le dos de la défense.",
+    "Comme à chaque match.",
+    "Deux passes de Tom…",
+    "deux buts de Thomas !"
+   ],
+   "voice": "[intense] Mais deux passes dans le dos de la défense. Comme à chaque match. [excited] Deux passes de Tom… [shouting] deux buts de Thomas !"
+  },
+  {
+   "image": "N1.jpg",
+   "video": "clip1.mp4",
+   "kind": "veo",
+   "opts": {
+    "clip": [
+     3,
+     10
+    ]
+   },
+   "screen": "Clip animé (clip1, suite) · le lob de Thomas retombe au fond. « 35 M » à l'écran.",
+   "lines": [
+    "Dont un lob de trente-cinq mètres.",
+    "!! 35 M",
+    "Et une passe décisive en prime.",
+    "Conclusion : Thomas joue mieux…",
+    "quand il a mal dormi."
+   ],
+   "voice": "[dramatic] Dont un lob de trente-cinq mètres. Et une passe décisive en prime. [short pause] [amused] Conclusion : Thomas joue mieux… quand il a mal dormi."
+  },
+  {
+   "image": "N8.jpg",
+   "video": "clip3.mp4",
+   "kind": "veo",
+   "opts": {},
+   "screen": "Clip animé (clip3) · Nico (4) enchaîne une roulette légendaire. « ROULETTE » à l'écran.",
+   "lines": [
+    "Et tout le monde a tout donné.",
+    "Keanu, un marathon.",
+    "Sam, un deuxième semi-marathon.",
+    "Vincent, partout, tout le temps.",
+    "Et Nico… et ses roulettes légendaires.",
+    "!! ROULETTE"
+   ],
+   "voice": "[proud] Et tout le monde a tout donné. Keanu, un marathon. Sam, un deuxième semi-marathon. Vincent, partout, tout le temps. [amused] Et Nico… et ses roulettes légendaires."
+  },
+  {
+   "image": "assets/pilot/07.jpg",
+   "kind": "reuse",
+   "opts": {},
+   "screen": "Kevin et la défense qui monte (pilote 07).",
+   "lines": [
+    "Erwann, soixante-dix minutes en boitant.",
+    "Kevin, l'ischio qui tire.",
+    "Ayrton, une cheville en moins…",
+    "mais il a épuisé tout le monde.",
+    "Les adversaires… et ses coéquipiers."
+   ],
+   "voice": "[serious] Erwann, soixante-dix minutes en boitant. Kevin, l'ischio qui tire. [amused] Ayrton, une cheville en moins… mais il a épuisé tout le monde. Les adversaires… [laughs] et ses coéquipiers."
+  },
+  {
+   "image": "../ep02/N10.jpg",
+   "kind": "reuse",
+   "opts": {
+    "n": 1,
+    "zoom": 0.04
+   },
+   "screen": "Le bord du terrain : François au drapeau (image N10 de l'épisode 2).",
+   "lines": [
+    "Et sur la touche, comme toujours…",
+    "François, drapeau à la main."
+   ],
+   "voice": "[proud] Et sur la touche, comme toujours… François, drapeau à la main."
+  },
+  {
+   "image": "assets/pilot/09.jpg",
+   "kind": "reuse",
+   "opts": {},
+   "screen": "La célébration des Pingouins (pilote 09). 6-2 à l'écran.",
+   "lines": [
+    "Coup de sifflet final.",
+    "!! 6-2",
+    "Les Pingouins sont de retour !"
+   ],
+   "voice": "[dramatic] Coup de sifflet final. Six à deux. [shouting] Les Pingouins sont de retour !"
+  },
+  {
+   "image": "assets/pilot/18.jpg",
+   "kind": "reuse",
+   "opts": {
+    "n": 1
+   },
+   "screen": "Le stade de Pierrelaye au soleil (pilote 18).",
+   "lines": [
+    "Dimanche prochain, pas de match.",
+    "Mais le prochain chapitre… arrive bientôt.",
+    "Si t'as kiffé, like et abonne-toi.",
+    "On se retrouve au prochain épisode."
+   ],
+   "voice": "[serious] Dimanche prochain, pas de match. [mysterious] Mais le prochain chapitre… arrive bientôt. [short pause] [excited] Si t'as kiffé, like et abonne-toi. [whispers] On se retrouve au prochain épisode."
+  }
+ ]
+}
